@@ -2427,7 +2427,7 @@
       "sha256": "57699634177d8dfcaccc270f183eb724b01b8684b99f1c5743d80f6ee29038b2",
       "artifact_cache_used": true,
       "source_retrieved_at": "2026-10-24T21:23:05.063296+00:00",
-      "hash_checked_at": "2026-11-28T00:32:44.156673+00:00"
+      "hash_checked_at": "2026-12-04T23:55:53.282808+00:00"
     }
   ],
   "issues": [
@@ -2649,10 +2649,6 @@
           "Total Expenses": 752679000.0,
           "Rent Expense Supplemental": null,
           "Total Operating Income As Reported": 61305000.0,
-          "Diluted Average Shares": 804347000.0,
-          "Basic Average Shares": 791962000.0,
-          "Diluted EPS": 0.28900000000000003,
-          "Basic EPS": 0.29300000000000004,
           "Diluted NI Availto Com Stockholders": 58175000.0,
           "Net Income Common Stockholders": 58175000.0,
           "Otherunder Preferred Stock Dividend": 0.0,

@@ -1,7 +1,7 @@
 {
   "ticker": "ORK.OL",
   "framework": "sloan",
-  "computed_at": "2026-11-28T00:32:26.101123+00:00",
+  "computed_at": "2026-12-04T23:55:34.922748+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -205,12 +205,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "4506716473b881fb1296",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "0bfd5008917559ad5462",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:25.509678+00:00",
+        "source_fetched_at": "2026-12-04T23:55:34.467651+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -234,15 +234,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "0fb5602e253d819bd89c8314cf25bc78b6e1e48e6cb1b61fbf0e2b3e8f46ed85",
-          "income_stmt.parquet": "977236d6dedabd7d5848ee1f623fb65e1adcee9d306869eb9e1aee911269c0f0",
-          "cash_flow.parquet": "41e3c330dd6669beea27fcdbb0c55aa000366118c9c23b87d5437eef301832c5",
-          "prices.parquet": "70cb3d28fc99d2ec73c808881381155018b886463af6bc0fb41a49f8851532a1"
+          "balance_sheet.parquet": "9d1e582aa38cdc05bbff6025cf70e7152b4965118aabcebeb905a6ce149309fd",
+          "income_stmt.parquet": "73832033af4babc040eaf6a89d4457e9c2c416cae38864fde29defc245fcb672",
+          "cash_flow.parquet": "fe84a7e93a9a6cd1ac79c075117750f325d1f6471f3489c84ebbc9c6ce9d0bd1",
+          "prices.parquet": "0e0a7014f0528a81c8d846243b3f0474768cda282c36c7dfde2a494fa1bc1e12"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:26.070526+00:00",
+        "source_fetched_at": "2026-12-04T23:55:34.903611+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -272,15 +272,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "92a104186af89506b5af6dc9836ef2f0beb8d55dba6f6829b0d7fb2f08c33d56",
-          "quarterly_income_stmt.parquet": "1148f28c473662272237a575961111333de089dd1c1182f3f878fda4549640d5",
-          "quarterly_cash_flow.parquet": "a14e4b8d5a41ce5ab4a0e6562fa794a414c3d9746e681568bc7ec994859e1ee5"
+          "quarterly_balance_sheet.parquet": "86e29919332c1987d19cc4d881e5f3fb6d9a9a87d13437d8b096574b3f0112d1",
+          "quarterly_income_stmt.parquet": "88df04b023cd579d80db6f51c63682102765d33202f71eea5969885aaaf3e1be",
+          "quarterly_cash_flow.parquet": "1a099e11bdb98ecb89122fe4f500fb23795d86159c72657c67145da027ec2ad1"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 59,
+    "statement_age_days": 65,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -316,7 +316,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-11-28T00:32:25.520170+00:00",
+        "observed_at": "2026-12-04T23:55:34.486179+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -341,7 +341,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:26.076170+00:00",
+      "evaluation_as_of": "2026-12-04T23:55:34.907434+00:00",
       "ticker": "ORK.OL",
       "currency": "NOK",
       "unit": "currency units",

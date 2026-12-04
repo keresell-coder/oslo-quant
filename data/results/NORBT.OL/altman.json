@@ -1,7 +1,7 @@
 {
   "ticker": "NORBT.OL",
   "framework": "altman",
-  "computed_at": "2026-11-28T00:32:51.401572Z",
+  "computed_at": "2026-12-04T23:56:01.103495Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -69,12 +69,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "1450a98c8646cd7d0198",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "f1ac0c8dc41f407f08d8",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:50.783773+00:00",
+        "source_fetched_at": "2026-12-04T23:56:00.617037+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -99,15 +99,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "503d154269f888760a633c39ab9ce87ef66763f5dc3c363969cd4c72e69418c9",
-          "income_stmt.parquet": "2dc9cc88b90363835a18e6f0c32c73d5b17c9456973e1ba680355ec1d11e3c1e",
-          "cash_flow.parquet": "9972341c0dff905da9d35ab6f801e6c5898ed5b10f3fbe4acd8ef2aa7255df0a",
-          "prices.parquet": "0a0c5df2d49fe4a0b6f59cf37d81be50c72ddbcdaaac30325b2a761d18904623"
+          "balance_sheet.parquet": "562d804379da2bb15b79cc751934dc2b21ca605c0885a3c38e15a4924710ca16",
+          "income_stmt.parquet": "e7f339765fe88aef24176a7cecd2d45244267c515e09df2b79668bd8b3a44510",
+          "cash_flow.parquet": "d3220169c888e9907d97239310abecc97721d4b485371b39749721f4401dbcb8",
+          "prices.parquet": "15c8895b678532e6acc4cd2203ec6056196540da92649eb255fbad581842553b"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:51.359263+00:00",
+        "source_fetched_at": "2026-12-04T23:56:01.078924+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -138,15 +138,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "4e1be6073065ce93badd893d2687b6665eb7ee878b386baf86ead05fa82bff87",
-          "quarterly_income_stmt.parquet": "338c7bbe2e3d8f810f29799fce279cb395bac38f3ede120b7fde136962cdc659",
-          "quarterly_cash_flow.parquet": "8c7b61a7b5615c1ba513e10b263414613864062d37b829110d1c53c161feb96e"
+          "quarterly_balance_sheet.parquet": "aeb4b6c37d6087867b21a50feb52da39e93eb0e753e6d5b512c887289aeaa193",
+          "quarterly_income_stmt.parquet": "abcd40d4b9063370d18cb2697e6802dbf6be3fd1dfb5257e38e06daede311cf3",
+          "quarterly_cash_flow.parquet": "976b702b1f41ac813ab769044e1e86506ab011a97f22ac8e795262930e778cab"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 59,
+    "statement_age_days": 65,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -182,7 +182,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-11-28T00:32:50.794756+00:00",
+        "observed_at": "2026-12-04T23:56:00.636411+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -207,7 +207,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:51.365745+00:00",
+      "evaluation_as_of": "2026-12-04T23:56:01.082855+00:00",
       "ticker": "NORBT.OL",
       "currency": "NOK",
       "unit": "currency units",

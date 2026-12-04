@@ -1,7 +1,7 @@
 {
   "ticker": "SALM.OL",
   "framework": "dupont",
-  "computed_at": "2026-11-28T00:32:24.545006Z",
+  "computed_at": "2026-12-04T23:55:33.442216Z",
   "periods": {
     "LTM 2026-09": {
       "net_profit_margin": 0.106,
@@ -78,12 +78,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "dc7bd78faa7e6e919125",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "694d1421e3c183445808",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:23.874722+00:00",
+        "source_fetched_at": "2026-12-04T23:55:32.772794+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -108,15 +108,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "f6c852b5cdd7caea0932dce91028bff19b32f01626fe01c5ca69740d75790fcd",
-          "income_stmt.parquet": "79ecfa5757781ee190f3d91136ab04d34fcb388cbff8e92d910183d8bc7f8df3",
-          "cash_flow.parquet": "f0f73bfbbea36ae0cbcddc54cfbf0150533b7066389942f74e6bf418130ce6f7",
-          "prices.parquet": "6617d691ae540f71a4ff1ed1170707d38544802df2911936e429fe4e75b0cd54"
+          "balance_sheet.parquet": "c8bddee13389acb0d3ef2077eb7f39d679252798db5bf30c9c8833fb67be9fe7",
+          "income_stmt.parquet": "06522ed3557b0bfe3d34cf12efdd1f45713ddf40c2b63f4ea02c9db16ffef566",
+          "cash_flow.parquet": "e9bfd2e1389a0a5e0ffe12055d05e0eef5dc58a0fb5329c96d80fd771b4ed859",
+          "prices.parquet": "582f8314c246917ba5c223a5731ffd4d76b1012a747a24df7ec11fda719689d5"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:24.370066+00:00",
+        "source_fetched_at": "2026-12-04T23:55:33.326096+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -145,15 +145,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "e0f03bb535c91d4fb2d03c91e1aefbcfcc8dc6f049f7e064ca2cecb58a2da6d5",
-          "quarterly_income_stmt.parquet": "a49dcff5e8a50de2aaa92fb6a02a9f5b5e520c0bc692fb0f939bfe770c7e44e6",
-          "quarterly_cash_flow.parquet": "3dbe2c671ec0bc59bd7041d23ab94e26111de5216b852d5b3371b895d239d080"
+          "quarterly_balance_sheet.parquet": "8f81db9986ae0cbb94ba8c6894aff983a84f702c2a8c406767ae6b9b4618405e",
+          "quarterly_income_stmt.parquet": "6827e25923e76767c4d33c194d69be6cfaeefc10bf224f9985be575671155884",
+          "quarterly_cash_flow.parquet": "93115c0bf9241cd1036976cfb5bfcf50f8de844ad8c3cac0d18bb7c230d2b944"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 59,
+    "statement_age_days": 65,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -189,7 +189,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-11-28T00:32:23.886180+00:00",
+        "observed_at": "2026-12-04T23:55:32.793367+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -214,7 +214,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:24.375247+00:00",
+      "evaluation_as_of": "2026-12-04T23:55:33.329791+00:00",
       "ticker": "SALM.OL",
       "currency": "NOK",
       "unit": "currency units",

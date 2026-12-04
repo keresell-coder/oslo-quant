@@ -1,7 +1,7 @@
 {
   "ticker": "SCATC.OL",
   "framework": "altman",
-  "computed_at": "2026-11-28T00:32:41.656421Z",
+  "computed_at": "2026-12-04T23:55:50.420631Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -69,12 +69,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "1e5c27df9260e2b25444",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "ee32b8035aa09359f415",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:41.182169+00:00",
+        "source_fetched_at": "2026-12-04T23:55:49.875098+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -99,15 +99,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "aab77330f9dd13c399f5c2ce470150b38867e63f77e1429b59dd7d1b92e86ccf",
-          "income_stmt.parquet": "05ecff07a2a2a8b2a297b8c8f078b39ebe9a651bb2818968550a7cf58e3111e1",
-          "cash_flow.parquet": "3963cec5a3f5838b7b3a1db0645d8cb4992e1e3138fa4b29dc09c7f9d7a37c99",
-          "prices.parquet": "027eda3c826772320d15759e122f885be7da6ce6e949c28450785d26f83f3be4"
+          "balance_sheet.parquet": "c3885c876ae87c2fd7e2b5b56947ad385db68e2d41cd56b29ff46596210adadd",
+          "income_stmt.parquet": "87a2b4e05393ccddcafd914d98be4e607d574a5625ae4d9d85eecb4956cc1e87",
+          "cash_flow.parquet": "15c92653ebac5734ec6f8fa22a4cc997fe910691d00f69188c6146602a03052b",
+          "prices.parquet": "291491e4e252089dee7e3bf5138ddbe54b5259997621d1c23699ff037852d6b8"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:41.615848+00:00",
+        "source_fetched_at": "2026-12-04T23:55:50.396266+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -121,7 +121,6 @@
           "income_stmt": [
             "2025-03-31",
             "2025-06-30",
-            "2025-09-30",
             "2025-12-31",
             "2026-03-31",
             "2026-06-30",
@@ -138,15 +137,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "4128a1d5708df55b36af167975bb1fa89bf54202c4e1dd7f0aa7f5a6ef672352",
-          "quarterly_income_stmt.parquet": "c096ae186fb0e99976590fc54c2403fc8e7d07be605446f48b454d5c28036e97",
-          "quarterly_cash_flow.parquet": "8eb3cfa3c81960e85e1c28461a5ad677f8686a7e39a92387bb34da63786b0273"
+          "quarterly_balance_sheet.parquet": "c492340867029d0319e63fb0a8cfc1d7e319a360dc56f6edf8c3d64d781a5743",
+          "quarterly_income_stmt.parquet": "6f897116c3dfb33ec850f9e560dc157277fccb86aa623bdef300b80cb1b74ea7",
+          "quarterly_cash_flow.parquet": "a05e399cb8dcc0531c617d9fd287d9353a013f4dbec0e2940a1de989c79d5aa2"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 59,
+    "statement_age_days": 65,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -182,7 +181,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-11-28T00:32:41.193535+00:00",
+        "observed_at": "2026-12-04T23:55:49.894566+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -207,7 +206,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:41.622058+00:00",
+      "evaluation_as_of": "2026-12-04T23:55:50.400143+00:00",
       "ticker": "SCATC.OL",
       "currency": "NOK",
       "unit": "currency units",

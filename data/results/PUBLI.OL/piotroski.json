@@ -1,7 +1,7 @@
 {
   "ticker": "PUBLI.OL",
   "framework": "piotroski",
-  "computed_at": "2026-11-28T00:32:40.243525+00:00",
+  "computed_at": "2026-12-04T23:55:48.827902+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -309,12 +309,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "7a27c541584e14841667",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "7ebe42b6b06ad9682d02",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:39.364739+00:00",
+        "source_fetched_at": "2026-12-04T23:55:47.925011+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -339,15 +339,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "224c7d945b98b85d16c3ee2deb2e268139cf1ef6b74c42cbf932fb4ccf536ed5",
-          "income_stmt.parquet": "8bb2d252b6fedfdd5230ebcbb7046f015002735ed863caa5c735391256e9de13",
-          "cash_flow.parquet": "37f7d6dbac275dd44774cc10457f745ca288c6333d89cadddd4913f8b6ca9aa1",
-          "prices.parquet": "22a152ac12416d75f1f6d6b0e23342e4adbac38c5f0923cd33adbabf795d8c5d"
+          "balance_sheet.parquet": "7cd4b23a437c0acf70c41268b7606e1532e79f671c2ff18614ace7afee4c1974",
+          "income_stmt.parquet": "8fde9fc72ed6899f6a10bceb68c4510c42f8b561893623298aa31e9e3bf53583",
+          "cash_flow.parquet": "def03a1b479e2496406bf3d5f01c59d1148ceaa102b61bf9487ac48598a5e62c",
+          "prices.parquet": "f3c51125de6ccdf5b2b2f6a391cf6db4e7e5df2017c4aa4211acaf0e3f1f5fb6"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:40.096564+00:00",
+        "source_fetched_at": "2026-12-04T23:55:48.703860+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-06-30",
@@ -376,15 +376,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "67ddedef399689b13ba81b9eaacaf60b64ba489f404819914861ba4002e967b4",
-          "quarterly_income_stmt.parquet": "5c7ab087b8a507281f2de1d3e33fa1744370ccdb6a31ba5bf1958542ec295c46",
-          "quarterly_cash_flow.parquet": "2da775e1fbc52ba799ade66f6a0ace97d433c1919e37b52debc327284b189b81"
+          "quarterly_balance_sheet.parquet": "7602e90dcced77f526def367f28b00acac4c03e905153f0122a4ed9031807612",
+          "quarterly_income_stmt.parquet": "ebdfd79616bb963d7c7f60aba3c6434f86c966302651349c65027c34a09b9254",
+          "quarterly_cash_flow.parquet": "1a8818fea6d9fbecfe3e7990376d911bb500fe86a2a50ba9f88190b5f896ba17"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 59,
+    "statement_age_days": 65,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -419,8 +419,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "SEK",
-        "rate": 1.044800043106079,
-        "observed_at": "2026-11-28T00:32:39.570872+00:00",
+        "rate": 1.0435999631881714,
+        "observed_at": "2026-12-04T23:55:48.056704+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -641,7 +641,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:40.103516+00:00",
+      "evaluation_as_of": "2026-12-04T23:55:48.708231+00:00",
       "ticker": "PUBLI.OL",
       "currency": "SEK",
       "unit": "currency units",

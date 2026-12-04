@@ -1,7 +1,7 @@
 {
   "ticker": "BORR.OL",
   "framework": "dupont",
-  "computed_at": "2026-11-28T00:32:32.982246Z",
+  "computed_at": "2026-12-04T23:55:42.044207Z",
   "periods": {
     "LTM 2026-09": {
       "net_profit_margin": -0.3095,
@@ -78,12 +78,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "263e14d3e9a6d12f2c53",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "066ce01d8b099f853e27",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:32.504286+00:00",
+        "source_fetched_at": "2026-12-04T23:55:41.457118+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -108,15 +108,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "485b437836f1a1db742f5373087d934c11ff58457f9f31ef2e1bad46caca7ec2",
-          "income_stmt.parquet": "76ead7c0cf0e3a0a2c1059710ef7a8244c5d1f45542fc03341b3a60f80bd98fb",
-          "cash_flow.parquet": "253965ec1972337c855c5aaf858c2b97b8e901d3070b1c958209373b5a338c61",
-          "prices.parquet": "72195cbdb9d575fb719fc00bd5141c569c438505d88ab8357754951f1e227c37"
+          "balance_sheet.parquet": "4e8466f4ee9f4576ace2d4299419baafa94887871cd0b026036c13f8d6f1f4af",
+          "income_stmt.parquet": "342547eebf120d20e880c41635113600ab34b5a1dfcd5161f528da3813066f05",
+          "cash_flow.parquet": "0682e496f023f85a5e7ffc697bfc643885cc61aa965b0acd0d532cc3888aeda3",
+          "prices.parquet": "416955d1ed131eacd31cb3153573ee19e2ff64e66deea320589f299f29ffe2be"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:32.970092+00:00",
+        "source_fetched_at": "2026-12-04T23:55:42.036774+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -146,15 +146,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "ff37c34b785e3728a0e6b78fd05941db1b6b051e0514a73938771f957658d39d",
-          "quarterly_income_stmt.parquet": "f76ba7f64b176c30681c7a3e0c8d275835795b38caf4e593b2ca654582cfd148",
-          "quarterly_cash_flow.parquet": "9211d859d79319c147b8487e1d1051aaea8450e1cedf38a56ceabf21d59858c8"
+          "quarterly_balance_sheet.parquet": "ac6939d6c9bea8c5214cde6a579d965869990f2afbb291ad38960999937b3bc7",
+          "quarterly_income_stmt.parquet": "b17bdfd0c55d1d7a51ec553de885e6d09e7e5abb38de829b8f767255b6389b7c",
+          "quarterly_cash_flow.parquet": "ff2124ff3f18baaddcaed575803043f2e6a9f028168d01b3de75a5e1c9cc3bd1"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 59,
+    "statement_age_days": 65,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -189,8 +189,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "USD",
-        "rate": 0.10194718837738037,
-        "observed_at": "2026-11-28T00:32:32.516981+00:00",
+        "rate": 0.1009703204035759,
+        "observed_at": "2026-12-04T23:55:41.485250+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -215,7 +215,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:32.976218+00:00",
+      "evaluation_as_of": "2026-12-04T23:55:42.040712+00:00",
       "ticker": "BORR.OL",
       "currency": "USD",
       "unit": "currency units",

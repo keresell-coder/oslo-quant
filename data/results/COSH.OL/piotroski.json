@@ -1,7 +1,7 @@
 {
   "ticker": "COSH.OL",
   "framework": "piotroski",
-  "computed_at": "2026-11-28T00:32:34.274506+00:00",
+  "computed_at": "2026-12-04T23:55:43.553818+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -309,12 +309,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "cbdd24241adfbb3f1587",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "689d2f76ef178a370b40",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:33.746072+00:00",
+        "source_fetched_at": "2026-12-04T23:55:42.878111+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -338,15 +338,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "147eb6b24548f7fe2d7a52b67bd964913cd8fbd0a4eca5d6aac3531c41198a5e",
-          "income_stmt.parquet": "9a0b3afd3ad520fd96b16ea0504aed14161ee97078ea80e38ef1de3363682df9",
-          "cash_flow.parquet": "b7799d55423fb3a25c96a45a4ca172db5170cbfb7e0e0174fb820101c60bed16",
-          "prices.parquet": "b8aab07a9f7769d8a3271751f27f0aea8131da3f0c6ea3f93e9c834b0d8f717b"
+          "balance_sheet.parquet": "0c7630a6a00e858487d12ac4bffe1f882bf6e93d27befdb959fb01e95d3abdff",
+          "income_stmt.parquet": "6a9946736d96f180b469791eab67f76ede9b060d8a462921338ed63082b5f466",
+          "cash_flow.parquet": "008ecf2277ade8af466423bb782640a999b0e91da54dc3a4be2e3e85d84b6655",
+          "prices.parquet": "53b5ad4736a68f820314b5f6452420d1f7a1e1bda866e9d1f008bdbff4ba69f2"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:34.254075+00:00",
+        "source_fetched_at": "2026-12-04T23:55:43.541362+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-12-31",
@@ -372,15 +372,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "da6d1233a1f88b7572382f24f57bd3e6811afcf77eb70bb1fac57e706d573031",
-          "quarterly_income_stmt.parquet": "b421abed218f491ac8168479dd9917f0043f7b0044a7b95567a02db7c93bf9f2",
-          "quarterly_cash_flow.parquet": "086d7c4c2225c6c386e839b1f8fa41b0ae4af5056a200aa17bd545f3b3dfece4"
+          "quarterly_balance_sheet.parquet": "839674aeead7c9fffb9f44d316af3135438ad9799e756b9d25ee978f4ee58aea",
+          "quarterly_income_stmt.parquet": "05f8603f43a446a61a5deeccfc2a5066597511c250f7fb92e0b84285fed80c02",
+          "quarterly_cash_flow.parquet": "6dc37c64f1c37332a3de140e9fce126a3e951b3308a648a381b6b01a6beb1410"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 59,
+    "statement_age_days": 65,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -415,8 +415,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "USD",
-        "rate": 0.10194718837738037,
-        "observed_at": "2026-11-28T00:32:33.758013+00:00",
+        "rate": 0.1009703204035759,
+        "observed_at": "2026-12-04T23:55:42.898227+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -441,7 +441,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:34.259538+00:00",
+      "evaluation_as_of": "2026-12-04T23:55:43.545124+00:00",
       "ticker": "COSH.OL",
       "currency": "USD",
       "unit": "currency units",

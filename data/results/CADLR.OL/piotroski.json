@@ -1,7 +1,7 @@
 {
   "ticker": "CADLR.OL",
   "framework": "piotroski",
-  "computed_at": "2026-11-28T00:32:37.010232+00:00",
+  "computed_at": "2026-12-04T23:55:45.864150+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-06": {
@@ -309,12 +309,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "736b974c2284c4032e10",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "486dcc53cc95e08e7df1",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:36.471230+00:00",
+        "source_fetched_at": "2026-12-04T23:55:45.463646+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -339,15 +339,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "e52f5490209acf84a97336382ed30a3baa247e5f16f93fd0b6c5ff8cac3c627b",
-          "income_stmt.parquet": "fae1e7568370edac8cbcf359cfeeedae0695b730fb3893d0f8ffb682c22d2242",
-          "cash_flow.parquet": "0fb492815ead2d237f9fd74a96bebe7d5e515324dc6725590ed322486e5f6978",
-          "prices.parquet": "60f74ea28cc70a2848c29b13903e548113d4ba5922ee56d10d8d04e77c894cf3"
+          "balance_sheet.parquet": "636931d71a1a3f0f87f805f1ead0e1c6c0989365a6224b44521c9bf79b40c5c1",
+          "income_stmt.parquet": "d17927e3351732fcb43937cc29e052bf366dd4a56edc87030a0e6d705922885c",
+          "cash_flow.parquet": "1692904e1db4de8a19909db70442f47965158efd853a617f6cce49f722254128",
+          "prices.parquet": "393777471c93bea7d7c9b040685b696b2fa6a92ff953077442996dc4898bc6f9"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:36.987410+00:00",
+        "source_fetched_at": "2026-12-04T23:55:45.850206+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -375,15 +375,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "888926b827d8243ecc263450fbc96b77dac4a5b53cfa5a0a107e05c723eaa37c",
-          "quarterly_income_stmt.parquet": "98f956826db289641030bf8b28485f3d00ebb4a38b5ed6c0b51472e3ea5ff11d",
-          "quarterly_cash_flow.parquet": "00e16cd7231f5377d6206b96d52f0e8c028584af7696aba241cbb9447230f1b1"
+          "quarterly_balance_sheet.parquet": "9987b85d65c8afc0ae29c4a933d2c85605c3337d5a13e17004482f6291784b0d",
+          "quarterly_income_stmt.parquet": "7bb3aef764fa39838bcb6ceee65e04be61314c46a981226a59b0296e140a9c12",
+          "quarterly_cash_flow.parquet": "444a8d5bcdfb8fcbf1ff35a2d918efdf630a0999d47e53e1db0b850f74e561af"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-06-30",
-    "statement_age_days": 151,
+    "statement_age_days": 157,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -418,8 +418,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "EUR",
-        "rate": 0.09334799647331238,
-        "observed_at": "2026-11-28T00:32:36.483094+00:00",
+        "rate": 0.09306000173091888,
+        "observed_at": "2026-12-04T23:55:45.485340+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -444,7 +444,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:36.993199+00:00",
+      "evaluation_as_of": "2026-12-04T23:55:45.853939+00:00",
       "ticker": "CADLR.OL",
       "currency": "EUR",
       "unit": "currency units",

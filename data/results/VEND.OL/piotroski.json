@@ -1,7 +1,7 @@
 {
   "ticker": "VEND.OL",
   "framework": "piotroski",
-  "computed_at": "2026-11-28T00:32:30.134772+00:00",
+  "computed_at": "2026-12-04T23:55:39.181007+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -309,12 +309,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "f07953119444893a99e4",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "10c8f4cbb40090900b3b",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:29.588919+00:00",
+        "source_fetched_at": "2026-12-04T23:55:38.603247+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -338,15 +338,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "893bb300f202635ab0f24c42ef0d76a30aba16fd5f5fcad0fcca87a9b68c3981",
-          "income_stmt.parquet": "2e19f1abf5a586c9bee328ec6a2349e13bfb695224338e7323b026d458a72026",
-          "cash_flow.parquet": "2bd0c70f1a7f83574d9ccdea2f05c66d4500c7f8865adf7aa4870eea959d2936",
-          "prices.parquet": "e82fe82683ebca48c0adc91cbfa90b98b937757a1e7b017d01c922f90e508324"
+          "balance_sheet.parquet": "d4815201610baccd8d5b59803edcf994634ef57decd56168cf632d95d8a86e75",
+          "income_stmt.parquet": "c02a98cfc8ac44d3cdf3fdbb06267945e89b9792d9b9e9f1d80ac88846b74426",
+          "cash_flow.parquet": "f1d1846024d72398c17595facff6407ef04d4b2775ffb19f8076289d35400f6d",
+          "prices.parquet": "9d153e7f14e54e30c65eafb13f305090dd967bc6e90aca9dc735edb09c335cf9"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:30.112780+00:00",
+        "source_fetched_at": "2026-12-04T23:55:39.167143+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -359,7 +359,6 @@
           "income_stmt": [
             "2025-03-31",
             "2025-06-30",
-            "2025-09-30",
             "2025-12-31",
             "2026-03-31",
             "2026-06-30",
@@ -376,15 +375,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "9616a117f971e8e0c2a21f56c2aee12161cf73b5b03b8af06783b457453226b8",
-          "quarterly_income_stmt.parquet": "f102757de25c3bcc2eb1026cdb8e41b0a8e9d309db60355258c23769b8bfdd36",
-          "quarterly_cash_flow.parquet": "2e793dee81057d9c0bf5fdd8d8a30241f62bd246cb5a0e93a304a82b26859910"
+          "quarterly_balance_sheet.parquet": "a0198e6aa02af39d6ed3105e1f36d01d4c82761478a9f1e189ee22f341fd3f3c",
+          "quarterly_income_stmt.parquet": "39f9d9c27a020a3e11bfa1f2ca3b548f5081ca16c6bb938849e0a82bb1bb47c0",
+          "quarterly_cash_flow.parquet": "84a9b7395698b4e27ca66d7d9143a4b7566c6f70d90afa03493f376fcb11e357"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 59,
+    "statement_age_days": 65,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -420,7 +419,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-11-28T00:32:29.599313+00:00",
+        "observed_at": "2026-12-04T23:55:38.622660+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -445,7 +444,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:30.118628+00:00",
+      "evaluation_as_of": "2026-12-04T23:55:39.171204+00:00",
       "ticker": "VEND.OL",
       "currency": "NOK",
       "unit": "currency units",

@@ -1,7 +1,7 @@
 {
   "ticker": "HAFNI.OL",
   "framework": "piotroski",
-  "computed_at": "2026-11-28T00:32:38.438152+00:00",
+  "computed_at": "2026-12-04T23:55:47.167918+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -309,12 +309,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "380b93d9aa7142fd9b9daadbf386b188",
-    "snapshot_id": "fc3793c67f874b6f7d20",
+    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+    "snapshot_id": "3a9f80b5cac8aa219ef1",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-11-28T00:32:37.902788+00:00",
+        "source_fetched_at": "2026-12-04T23:55:46.689186+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -339,15 +339,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "1dbb73cee19aeff2a0ecc76302760530990c594584d55bbaab7c0ca7d6c28ca7",
-          "income_stmt.parquet": "8abbf86da44d6cb264f83321e6af9d01ef9193d1ff4363758bb1a838c5af8ea7",
-          "cash_flow.parquet": "59c3d9ab3a9d0554e598a6ca3aa5aff1246bccc262f043ebbfad9e689979541c",
-          "prices.parquet": "b6875600558a5b6955d42572e264afaf6c00ed79129509fac89a32b75a300cd6"
+          "balance_sheet.parquet": "06d875cecf61e6a5b23fd8331aa74776303e14e24802327b74e16a9516b0affb",
+          "income_stmt.parquet": "b11ca675ccef0913e57c16e16433c9a84e20db1c5236c662b6c6f2f5eb1ce73b",
+          "cash_flow.parquet": "f5725d45aec1f7550b4360afc0a31b0ed5c6ecbddcf87b2a17ee5cc639edc9f8",
+          "prices.parquet": "94f198066206911337da94db923c367461410b9074880123133e538613002cf9"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-11-28T00:32:38.413985+00:00",
+        "source_fetched_at": "2026-12-04T23:55:47.153298+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -378,15 +378,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "be9c0b298884dce3b58983a86a83785fdbfa6ba6809b2134ef36685ddd470ca8",
-          "quarterly_income_stmt.parquet": "ebfc51ca12f0ead77244ed9e57d8ec8a8a837aaad50179ff0f71f16adfe483af",
-          "quarterly_cash_flow.parquet": "cc43f181290bf913d3c0e700c03c891480e4d734a01034e0d0f79d021157f8b0"
+          "quarterly_balance_sheet.parquet": "53434fc536d8f761a00882136af5436b38de1d72f5e4bf5d981c79596d8e4933",
+          "quarterly_income_stmt.parquet": "7325e62621a93924232fac0e990d057fa394f70fbaacf75d5f5bb147fc3f9b0b",
+          "quarterly_cash_flow.parquet": "aa20f8bbba3b40db13942853975d79ae0cd6f744dc06df7127d2fc1af7578747"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 59,
+    "statement_age_days": 65,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -421,8 +421,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "USD",
-        "rate": 0.10194718837738037,
-        "observed_at": "2026-11-28T00:32:37.914866+00:00",
+        "rate": 0.1009703204035759,
+        "observed_at": "2026-12-04T23:55:46.709803+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -447,7 +447,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-11-28T00:32:38.420662+00:00",
+      "evaluation_as_of": "2026-12-04T23:55:47.157506+00:00",
       "ticker": "HAFNI.OL",
       "currency": "USD",
       "unit": "currency units",
