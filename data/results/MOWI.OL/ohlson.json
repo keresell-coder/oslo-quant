@@ -1,28 +1,11 @@
 {
   "ticker": "MOWI.OL",
   "framework": "ohlson",
-  "computed_at": "2026-12-04T23:55:31.791760Z",
+  "computed_at": "2026-12-12T08:44:52.221801Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
-    "LTM 2026-09": {
-      "o_score": -2.4965,
-      "bankruptcy_probability": null,
-      "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
-      "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
-      "interpretation": "Experimental adapted index; no probability or risk band",
-      "inputs": {
-        "tl_ta": 0.5714,
-        "wc_ta": 0.2991,
-        "cl_ca": 0.3127,
-        "oeneg": 0,
-        "ni_ta": 0.0674,
-        "cfo_tl": 0.1382,
-        "intwo": 0,
-        "chin": -0.0008
-      }
-    },
     "2025": {
-      "o_score": -2.6998,
+      "o_score": -2.6972,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -39,7 +22,7 @@
       }
     },
     "2024": {
-      "o_score": -2.7686,
+      "o_score": -2.766,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -56,7 +39,7 @@
       }
     },
     "2023": {
-      "o_score": -2.5765,
+      "o_score": -2.574,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -94,12 +77,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
-    "snapshot_id": "5012ea0890e838ac53ea",
+    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
+    "snapshot_id": "2106d11be7045c520e4f",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-04T23:55:31.038078+00:00",
+        "source_fetched_at": "2026-12-12T08:44:51.410057+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -125,14 +108,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "86ed8ec54845165aeed636f4bedbf346929717766eed0672f895f261261b88af",
-          "income_stmt.parquet": "cdaae2fbd303911d024ad6bfa2339a4e268f88b21b7f9781a9c73cf8525529c2",
+          "income_stmt.parquet": "bee899b8978d2a26dfebe66fb80b732b0a3b117c6113641dc30206ca4e29da6a",
           "cash_flow.parquet": "64c81b0ba56606135661d32e87cd24fbdb282a26a0182f25b3b19a9fc216b466",
-          "prices.parquet": "4e946f0de22c0867820c19bbe1251b668471be45f7a9713e445e71aa20a847e6"
+          "prices.parquet": "a3d76c5de062d9271d98bafc895fb5914b561b56e88672570b5be17fe2a61579"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-04T23:55:31.608293+00:00",
+        "source_fetched_at": "2026-12-12T08:44:52.017374+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -164,14 +147,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "103a0a681a57c471db1c83ee522c27deff8bd05331f60117a9ea4f4949929fe8",
-          "quarterly_income_stmt.parquet": "c86a0a0344dabb441b79f665130e4375d90a5d33c46c2bcd5b53074bd0e85a20",
+          "quarterly_income_stmt.parquet": "acff61c85240d994ae7d7d567daa180b87773f631e8752c319d23bf3916981dc",
           "quarterly_cash_flow.parquet": "4a80c2ff490fa8f76eb685a839001f32a023c616ac74d50af06c7c727cec43b9"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 65,
+    "statement_age_days": 73,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -206,8 +189,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "EUR",
-        "rate": 0.09306000173091888,
-        "observed_at": "2026-12-04T23:55:31.210203+00:00",
+        "rate": 0.09337600320577621,
+        "observed_at": "2026-12-12T08:44:51.531338+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -232,7 +215,7 @@
     "debt_inputs": {
       "status": "qualified-selected-debt",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-04T23:55:31.627173+00:00",
+      "evaluation_as_of": "2026-12-12T08:44:52.034688+00:00",
       "ticker": "MOWI.OL",
       "currency": "EUR",
       "unit": "currency units",
@@ -505,15 +488,6 @@
           "Long Term Capital Lease Obligation": null,
           "Current Capital Lease Obligation": null,
           "Total Debt": null
-        },
-        "LTM 2026-09": {
-          "Long Term Debt": 3105800000.0,
-          "Current Debt": 0.0,
-          "Long Term Debt And Capital Lease Obligation": 3527200000.0,
-          "Current Debt And Capital Lease Obligation": 207600000.0,
-          "Long Term Capital Lease Obligation": 421400000.0,
-          "Current Capital Lease Obligation": 207600000.0,
-          "Total Debt": 3734800000.0
         }
       },
       "provider_annual_balance_period_ends": [
@@ -787,7 +761,7 @@
             "sha256": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380",
             "artifact_cache_used": true,
             "source_retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-            "hash_checked_at": "2026-12-04T23:55:31.626260+00:00"
+            "hash_checked_at": "2026-12-12T08:44:52.033830+00:00"
           }
         ],
         "issues": [

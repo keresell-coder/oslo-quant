@@ -1,75 +1,89 @@
 {
   "ticker": "VSAT",
   "framework": "dupont",
-  "computed_at": "2026-12-04T23:55:51.796723Z",
+  "computed_at": "2026-12-12T08:45:11.718838Z",
   "periods": {
     "2026": {
-      "net_profit_margin": -0.0073,
-      "asset_turnover": 0.3025,
+      "net_profit_margin": -0.0169,
+      "asset_turnover": 0.1313,
       "equity_multiplier": 3.3292,
       "roe_3factor": -0.0074,
       "tax_burden": -0.3252,
       "interest_burden": 0.2254,
-      "ebit_margin": 0.1002,
+      "ebit_margin": 0.231,
       "roe_5factor": -0.0074,
       "net_income": -34086000.0,
-      "revenue": 4640280000.0,
+      "revenue": 2013306000.0,
       "avg_total_assets": 15337690000.0,
       "avg_equity": 4607066000.0
     },
     "2025": {
-      "net_profit_margin": -0.1272,
-      "asset_turnover": 0.2844,
+      "net_profit_margin": -0.2975,
+      "asset_turnover": 0.1216,
       "equity_multiplier": 3.3174,
       "roe_3factor": -0.12,
       "tax_burden": 1.0544,
       "interest_burden": 4.4207,
-      "ebit_margin": -0.0273,
+      "ebit_margin": -0.0638,
       "roe_5factor": -0.12,
       "net_income": -574962000.0,
-      "revenue": 4519571000.0,
+      "revenue": 1932759000.0,
       "avg_total_assets": 15889074000.0,
       "avg_equity": 4789630500.0
     },
     "2024": {
-      "net_profit_margin": -0.2495,
-      "asset_turnover": 0.3561,
+      "net_profit_margin": -0.5421,
+      "asset_turnover": 0.1639,
       "equity_multiplier": 2.7187,
       "roe_3factor": -0.2416,
       "tax_burden": 0.8953,
       "interest_burden": 1.5046,
-      "ebit_margin": -0.1852,
+      "ebit_margin": -0.4025,
       "roe_5factor": -0.2416,
       "net_income": -1068904000.0,
-      "revenue": 4283758000.0,
+      "revenue": 1971737000.0,
       "avg_total_assets": 12029850500.0,
       "avg_equity": 4424870000.0
     },
     "2023": {
-      "net_profit_margin": 0.4244,
-      "asset_turnover": 0.3307,
+      "net_profit_margin": 0.7952,
+      "asset_turnover": 0.1765,
       "equity_multiplier": 2.0214,
       "roe_3factor": 0.2837,
       "tax_burden": -6.6899,
       "interest_burden": 1.1981,
-      "ebit_margin": -0.0529,
+      "ebit_margin": -0.0992,
       "roe_5factor": 0.2837,
       "net_income": 1084806000.0,
-      "revenue": 2556158000.0,
+      "revenue": 1364188000.0,
       "avg_total_assets": 7730337000.0,
       "avg_equity": 3824310000.0
+    },
+    "2022": {
+      "net_profit_margin": null,
+      "asset_turnover": null,
+      "equity_multiplier": null,
+      "roe_3factor": null,
+      "tax_burden": null,
+      "interest_burden": null,
+      "ebit_margin": null,
+      "roe_5factor": null,
+      "net_income": null,
+      "revenue": null,
+      "avg_total_assets": null,
+      "avg_equity": null
     }
   },
   "financial_currency": "USD",
   "price_currency": "USD",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
-    "snapshot_id": "a44bf61133dc1b6df7b3",
+    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
+    "snapshot_id": "9f704c073c447da28be0",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-04T23:55:51.389797+00:00",
+        "source_fetched_at": "2026-12-12T08:45:11.168523+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2022-03-31",
@@ -95,14 +109,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "b4c32eac1041971e29a4cef80c7fbaf3eab1191f853a23a3e8b4309d4fa25467",
-          "income_stmt.parquet": "36ed2d04233bbbe6b0b299975b9bb4b918be375cb131e1e869b39fa130fbbd4e",
+          "income_stmt.parquet": "d9706ea5096cbec7fe6a5f59d59ce77942de2e4a4f1a6f5c1b227f544a2ae95d",
           "cash_flow.parquet": "f815383603a3a6e78e243552207c43aaaf9f7ed4d9072688268e106372bac9aa",
-          "prices.parquet": "701dd38501eca393368bb40478343a34b356523b8515c1388fdd9a8de2a5e461"
+          "prices.parquet": "2341888085718067cf85d325e7746d62ddeb50cd7e2c6ea4b608bfbb877d6255"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-04T23:55:51.791899+00:00",
+        "source_fetched_at": "2026-12-12T08:45:11.712333+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -133,14 +147,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "abb786b1c15b3f29864855bf5a8a0aa63b475957762d4533b12e8d4321dc14a7",
-          "quarterly_income_stmt.parquet": "6b16b9e2b5817133c63e090139cbd324559880159202257d8012b2951fc00947",
+          "quarterly_income_stmt.parquet": "8d1dc97b60ce083e4a35953c69b39ebc6e3f553c312840c2569f5ee4d659d413",
           "quarterly_cash_flow.parquet": "63bcac6ce476fe8ec001bd9d0f457e9b6ac8aa20a12d575450279fc44f0aed19"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 65,
+    "statement_age_days": 73,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -176,7 +190,7 @@
         "from": "USD",
         "to": "USD",
         "rate": 1.0,
-        "observed_at": "2026-12-04T23:55:51.415389+00:00",
+        "observed_at": "2026-12-12T08:45:11.180035+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -201,7 +215,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-04T23:55:51.793877+00:00",
+      "evaluation_as_of": "2026-12-12T08:45:11.714288+00:00",
       "ticker": "VSAT",
       "currency": "USD",
       "unit": "currency units",

@@ -1,21 +1,9 @@
 {
   "ticker": "KIT.OL",
   "framework": "altman",
-  "computed_at": "2026-12-04T23:55:59.696552Z",
+  "computed_at": "2026-12-12T08:45:18.803361Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
-    "LTM 2026-09": {
-      "z_score": null,
-      "original_reference_status": "withheld: original 1968 X4 needs dated market equity; book equity is not a substitute",
-      "zone": "Not assessable",
-      "z_score_prime": null,
-      "zone_prime": "Not assessable",
-      "x1_working_capital_to_assets": 0.2394,
-      "x2_retained_earnings_to_assets": null,
-      "x3_ebit_to_assets": 0.1085,
-      "x4_book_equity_to_liabilities": 0.6724,
-      "x5_revenue_to_assets": 1.1394
-    },
     "2025": {
       "z_score": null,
       "original_reference_status": "withheld: original 1968 X4 needs dated market equity; book equity is not a substitute",
@@ -26,7 +14,7 @@
       "x2_retained_earnings_to_assets": 0.2119,
       "x3_ebit_to_assets": 0.0919,
       "x4_book_equity_to_liabilities": 0.7344,
-      "x5_revenue_to_assets": 0.996
+      "x5_revenue_to_assets": 0.6594
     },
     "2024": {
       "z_score": null,
@@ -38,7 +26,7 @@
       "x2_retained_earnings_to_assets": 0.2187,
       "x3_ebit_to_assets": 0.098,
       "x4_book_equity_to_liabilities": 0.557,
-      "x5_revenue_to_assets": 1.164
+      "x5_revenue_to_assets": 0.7784
     },
     "2023": {
       "z_score": null,
@@ -50,7 +38,7 @@
       "x2_retained_earnings_to_assets": 0.1825,
       "x3_ebit_to_assets": 0.1343,
       "x4_book_equity_to_liabilities": 0.4619,
-      "x5_revenue_to_assets": 1.3347
+      "x5_revenue_to_assets": 0.9096
     },
     "2022": {
       "z_score": null,
@@ -62,19 +50,19 @@
       "x2_retained_earnings_to_assets": 0.114,
       "x3_ebit_to_assets": 0.0814,
       "x4_book_equity_to_liabilities": 0.3447,
-      "x5_revenue_to_assets": 1.1467
+      "x5_revenue_to_assets": 0.786
     }
   },
   "financial_currency": "EUR",
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
-    "snapshot_id": "a915d6a55878d3b5562c",
+    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
+    "snapshot_id": "a32d2d46fa8e88f62479",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-04T23:55:59.184407+00:00",
+        "source_fetched_at": "2026-12-12T08:45:18.272802+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -100,14 +88,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "447814861cee0ab001e97dd20a5d2ae2da09a668270aede84e31bef689d845e6",
-          "income_stmt.parquet": "e2cd7f9bd7212ea327930e3053a924f500fbc58bcb4c81be80bfffe5cf976ce5",
+          "income_stmt.parquet": "f2171e4c77ea69265ffb01507fdc7b3d7d330eef55370a91f2e63ab3bfda3e7a",
           "cash_flow.parquet": "c78f629494f9630fb46b5ffcfe9b68f0b0cb14f037a70fc1e2de9b6a3f10e43a",
-          "prices.parquet": "b470465ae0b11e4bc26ffaceb1174caf3afe6430be9215a5066283622988dd36"
+          "prices.parquet": "81b9f5c58dc32b9e0014deeedda0118d49129ac61aec41fee7053e1abb5fb242"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-04T23:55:59.674043+00:00",
+        "source_fetched_at": "2026-12-12T08:45:18.780193+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -136,14 +124,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "ee6c5fba36ff0bd4b9506355da09fc93ff4a9fa9d843154cae4dc7ea8072d730",
-          "quarterly_income_stmt.parquet": "a6c6e4f792a0773f7e103277352416c64e768d615db332f6194d3b402670672f",
+          "quarterly_income_stmt.parquet": "a6fce00cd3a3fceeb9b07b9f002d02230363dbf5c67b6caad0640560e1116ac0",
           "quarterly_cash_flow.parquet": "e6903bcd1c2aff8cbc298ea1cbcbc1cae8cab4c75638c2fd0caa7d9e0451d6f1"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 65,
+    "statement_age_days": 73,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -178,8 +166,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "EUR",
-        "rate": 0.09306000173091888,
-        "observed_at": "2026-12-04T23:55:59.204400+00:00",
+        "rate": 0.09337600320577621,
+        "observed_at": "2026-12-12T08:45:18.285107+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -204,7 +192,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-04T23:55:59.677689+00:00",
+      "evaluation_as_of": "2026-12-12T08:45:18.782914+00:00",
       "ticker": "KIT.OL",
       "currency": "EUR",
       "unit": "currency units",

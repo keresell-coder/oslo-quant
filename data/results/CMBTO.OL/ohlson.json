@@ -1,26 +1,9 @@
 {
   "ticker": "CMBTO.OL",
   "framework": "ohlson",
-  "computed_at": "2026-12-04T23:55:54.842969Z",
+  "computed_at": "2026-12-12T08:45:13.968441Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
-    "LTM 2026-06": {
-      "o_score": -1.8997,
-      "bankruptcy_probability": null,
-      "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
-      "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
-      "interpretation": "Experimental adapted index; no probability or risk band",
-      "inputs": {
-        "tl_ta": 0.6465,
-        "wc_ta": 0.0113,
-        "cl_ca": 0.8914,
-        "oeneg": 0,
-        "ni_ta": 0.0954,
-        "cfo_tl": 0.1373,
-        "intwo": 0,
-        "chin": 0.6795
-      }
-    },
     "2025": {
       "o_score": -0.5636,
       "bankruptcy_probability": null,
@@ -94,12 +77,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
-    "snapshot_id": "7b93ec63df50f16b3683",
+    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
+    "snapshot_id": "e639822c7c66b0e5ee0b",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-04T23:55:54.096164+00:00",
+        "source_fetched_at": "2026-12-12T08:45:13.573430+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -125,14 +108,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "93c7832a77cb5f09786c553976b7523332d30005db54fb78d5307facabfe5b8e",
-          "income_stmt.parquet": "d2acd62dbb91b877bb69c6b84959b4d5858ed82b343b4ecced086006da5b49ae",
+          "income_stmt.parquet": "5377d5b9977c4f5f2d5cb5db2285e53fdd64baf066d67e15c9a50da3f91062b1",
           "cash_flow.parquet": "8e144819eebd5179569617adab7badc6f8259955e2a16b8b2180131ea34c2db9",
-          "prices.parquet": "0e83185cf9d7916632c3b72385ca572e4cfe9bf6416c01abef0841745df022f8"
+          "prices.parquet": "98835e71c666d2e79d20169575d24cd035090e525bf3a45b42a56a488e8da9a5"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-04T23:55:54.818473+00:00",
+        "source_fetched_at": "2026-12-12T08:45:13.945100+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -161,14 +144,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "7c4093014693ad791a83315237a0d84e3f694fca26aa0764dd34ba6a6a6df0e7",
-          "quarterly_income_stmt.parquet": "4e38698526832ee4234f8fbcd4ae95a54a4563879adaa9f88cecefc5e7c7eae3",
+          "quarterly_income_stmt.parquet": "d92e20292e7d4a42fb34581a7cde858664745a22b62203f9ec7a4b689b2e3fa4",
           "quarterly_cash_flow.parquet": "e28b968d4239d39b139901203c09ffb83450d549d2efb30f3c144b5641aad81f"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-06-30",
-    "statement_age_days": 157,
+    "statement_age_days": 165,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -203,8 +186,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "USD",
-        "rate": 0.1009703204035759,
-        "observed_at": "2026-12-04T23:55:54.172171+00:00",
+        "rate": 0.10055708885192871,
+        "observed_at": "2026-12-12T08:45:13.584892+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -229,7 +212,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-04T23:55:54.822332+00:00",
+      "evaluation_as_of": "2026-12-12T08:45:13.947819+00:00",
       "ticker": "CMBTO.OL",
       "currency": "USD",
       "unit": "currency units",

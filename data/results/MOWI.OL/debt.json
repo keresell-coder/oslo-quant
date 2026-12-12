@@ -1,7 +1,7 @@
 {
   "status": "qualified-selected-debt",
   "contract_version": "2026-10-25-debt-v1",
-  "evaluation_as_of": "2026-12-04T23:55:31.627173+00:00",
+  "evaluation_as_of": "2026-12-12T08:44:52.034688+00:00",
   "ticker": "MOWI.OL",
   "currency": "EUR",
   "unit": "currency units",
@@ -274,15 +274,6 @@
       "Long Term Capital Lease Obligation": null,
       "Current Capital Lease Obligation": null,
       "Total Debt": null
-    },
-    "LTM 2026-09": {
-      "Long Term Debt": 3105800000.0,
-      "Current Debt": 0.0,
-      "Long Term Debt And Capital Lease Obligation": 3527200000.0,
-      "Current Debt And Capital Lease Obligation": 207600000.0,
-      "Long Term Capital Lease Obligation": 421400000.0,
-      "Current Capital Lease Obligation": 207600000.0,
-      "Total Debt": 3734800000.0
     }
   },
   "provider_annual_balance_period_ends": [
@@ -556,7 +547,7 @@
         "sha256": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380",
         "artifact_cache_used": true,
         "source_retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-        "hash_checked_at": "2026-12-04T23:55:31.626260+00:00"
+        "hash_checked_at": "2026-12-12T08:44:52.033830+00:00"
       }
     ],
     "issues": [

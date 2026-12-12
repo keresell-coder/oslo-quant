@@ -1,58 +1,9 @@
 {
   "ticker": "SCATC.OL",
   "framework": "sloan",
-  "computed_at": "2026-12-04T23:55:50.414434+00:00",
+  "computed_at": "2026-12-12T08:45:10.274347+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
-    "LTM 2026-09": {
-      "cfo_accruals": -2681000000.0,
-      "cfo_accrual_ratio": -0.0536,
-      "bs_accruals": null,
-      "bs_accrual_ratio": null,
-      "earnings_quality": "Unrated diagnostic",
-      "cash_conversion_description": "Operating cash flow exceeds net income",
-      "methods_divergence": null,
-      "methods_diverge_materially": false,
-      "net_income": -1215000000.0,
-      "operating_cash_flow": 1466000000.0,
-      "avg_total_assets": 50058500000.0,
-      "period_basis": "overlapping interim adaptation: LTM versus latest FY",
-      "bs_status": "withheld: income_taxes_payable, prior_income_taxes_payable, BS delta window does not match overlapping LTM flows",
-      "definitions": {
-        "cfo": "(Net Income - Operating Cash Flow) / average total assets; diagnostic, not original Sloan earnings definition",
-        "bs": "[(delta current assets - delta cash) - (delta current liabilities - delta current debt - delta income taxes payable) - depreciation/amortization] / average total assets"
-      },
-      "warning": "Sign alone is not durable earnings quality; acquisitions/discontinued operations can distort BS deltas. Neither method establishes a trading edge.",
-      "source_rows": {
-        "net_income": "Net Income",
-        "cfo": "Operating Cash Flow",
-        "assets": "Total Assets",
-        "opening_assets": "Total Assets",
-        "current_assets": "Current Assets",
-        "prior_current_assets": "Current Assets",
-        "cash": "Cash And Cash Equivalents",
-        "prior_cash": "Cash And Cash Equivalents",
-        "current_liabilities": "Current Liabilities",
-        "prior_current_liabilities": "Current Liabilities",
-        "current_debt": "Current Debt",
-        "prior_current_debt": "Current Debt",
-        "income_taxes_payable": null,
-        "prior_income_taxes_payable": null,
-        "depreciation_amortization": "Depreciation And Amortization"
-      },
-      "bs_components": {
-        "current_assets": 6821000000.0,
-        "prior_current_assets": 7185000000.0,
-        "cash": 3774000000.0,
-        "prior_cash": 5595000000.0,
-        "current_liabilities": 6980000000.0,
-        "prior_current_liabilities": 6774000000.0,
-        "current_debt": 3510000000.0,
-        "prior_current_debt": 2747000000.0,
-        "income_taxes_payable": null,
-        "prior_income_taxes_payable": null
-      }
-    },
     "2025": {
       "cfo_accruals": -1482000000.0,
       "cfo_accrual_ratio": -0.0309,
@@ -205,12 +156,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
-    "snapshot_id": "ee32b8035aa09359f415",
+    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
+    "snapshot_id": "3cd6df98f47523fdff78",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-04T23:55:49.875098+00:00",
+        "source_fetched_at": "2026-12-12T08:45:09.760758+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -236,14 +187,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "c3885c876ae87c2fd7e2b5b56947ad385db68e2d41cd56b29ff46596210adadd",
-          "income_stmt.parquet": "87a2b4e05393ccddcafd914d98be4e607d574a5625ae4d9d85eecb4956cc1e87",
+          "income_stmt.parquet": "4fa92a32a4b76b38e6433f28b50e36339f1288e04cd53da9e0471a19c6ab811b",
           "cash_flow.parquet": "15c92653ebac5734ec6f8fa22a4cc997fe910691d00f69188c6146602a03052b",
-          "prices.parquet": "291491e4e252089dee7e3bf5138ddbe54b5259997621d1c23699ff037852d6b8"
+          "prices.parquet": "fb15fd594db63d6e60045e65fe00f0e20090b4bd2520329705d5780be68e2917"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-04T23:55:50.396266+00:00",
+        "source_fetched_at": "2026-12-12T08:45:10.257097+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -274,14 +225,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "c492340867029d0319e63fb0a8cfc1d7e319a360dc56f6edf8c3d64d781a5743",
-          "quarterly_income_stmt.parquet": "6f897116c3dfb33ec850f9e560dc157277fccb86aa623bdef300b80cb1b74ea7",
+          "quarterly_income_stmt.parquet": "5ca27b4c8d8f3eb7868888962219a7c7f34d576086667db3fb64d66a4212a840",
           "quarterly_cash_flow.parquet": "a05e399cb8dcc0531c617d9fd287d9353a013f4dbec0e2940a1de989c79d5aa2"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 65,
+    "statement_age_days": 73,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -317,7 +268,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-12-04T23:55:49.894566+00:00",
+        "observed_at": "2026-12-12T08:45:09.772097+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -342,7 +293,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-04T23:55:50.400143+00:00",
+      "evaluation_as_of": "2026-12-12T08:45:10.259967+00:00",
       "ticker": "SCATC.OL",
       "currency": "NOK",
       "unit": "currency units",

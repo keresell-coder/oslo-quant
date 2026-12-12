@@ -1,127 +1,13 @@
 {
   "ticker": "MOWI.OL",
   "framework": "piotroski",
-  "computed_at": "2026-12-04T23:55:31.781730+00:00",
+  "computed_at": "2026-12-12T08:44:52.211754+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
-    "LTM 2026-09": {
-      "f_score": null,
-      "f_score_partial": 6,
-      "signals_assessable": 7,
-      "signals": {
-        "F1_positive_roa": 1,
-        "F2_positive_cfo": 1,
-        "F3_roa_increasing": 0,
-        "F4_accruals_quality": 1,
-        "F5_leverage_decreasing": null,
-        "F6_liquidity_improving": 1,
-        "F7_no_dilution": null,
-        "F8_gross_margin_improving": 1,
-        "F9_asset_turnover_improving": 1
-      },
-      "interpretation": "Not assessable (7 of 9 signals)",
-      "roa": 0.0701,
-      "cfo_to_assets": 0.0821,
-      "current_ratio": 3.1976,
-      "gross_margin": 0.5018,
-      "asset_turnover": 0.6189,
-      "period_basis": "overlapping interim adaptation: LTM versus latest FY",
-      "turnover_convention": "average total assets (Table1); paper prose uses opening assets, not uniquely settled",
-      "input_proxies": [
-        "Net Income proxy for pre-extraordinary income",
-        "Gross reported equity cash proceeds proxy; noncash issuance is not established by this row"
-      ],
-      "signal_definitions": {
-        "F7_no_dilution": "Legacy key: no gross reported equity cash proceeds (proxy); noncash issuance not established; share-count/net-issuance proxies are not used"
-      },
-      "denominators": {
-        "opening_assets": 10228500000.0,
-        "prior_opening_assets": 8554700000.0,
-        "average_assets": 10432750000.0,
-        "prior_average_assets": 9391600000.0
-      },
-      "source_rows": {
-        "assets": "Total Assets",
-        "opening_assets": "Total Assets",
-        "prior_opening_assets": "Total Assets",
-        "income": "Net Income",
-        "prior_income": "Net Income",
-        "cfo": "Operating Cash Flow",
-        "long_debt": "Long Term Debt",
-        "current_portion": null,
-        "prior_long_debt": "selected-primary: MOWI.OL-2025-current_maturities, MOWI.OL-2025-noncurrent_long_term",
-        "prior_current_portion": "selected-primary: MOWI.OL-2025-current_maturities, MOWI.OL-2025-noncurrent_long_term",
-        "prior_debt_assets": "Total Assets",
-        "prior_debt_opening_assets": "Total Assets",
-        "current_assets": "Current Assets",
-        "current_liabilities": "Current Liabilities",
-        "prior_current_assets": "Current Assets",
-        "prior_current_liabilities": "Current Liabilities",
-        "gross_equity_issuance": null,
-        "gross_profit": "Gross Profit",
-        "prior_gross_profit": "Gross Profit",
-        "revenue": "Total Revenue",
-        "prior_revenue": "Total Revenue"
-      },
-      "debt_input_audit": {
-        "2025": {
-          "current_maturities": 149900000.0,
-          "noncurrent_long_term": 2790100000.0,
-          "source_records": [
-            "MOWI.OL-2025-current_maturities",
-            "MOWI.OL-2025-noncurrent_long_term"
-          ],
-          "instrument_scope": "bank-and-bond-excluding-leases",
-          "measurement_basis": "carrying-amount-excluding-accrued-interest",
-          "period_end": "2025-12-31",
-          "currency": "EUR",
-          "provider_asset_control": {
-            "record_id": "MOWI.OL-2025-assets-control",
-            "provider_assets": 10228500000.0,
-            "primary_assets": 10228500000.0,
-            "difference": 0.0,
-            "rounding_tolerance": 50000.0,
-            "source": {
-              "id": "MOWI",
-              "ticker": "MOWI.OL",
-              "title": "MOWI AR2025",
-              "url": "https://mowi.com/wp-content/uploads/2025/05/Mowi-Annual-Report-2025.pdf",
-              "sha256": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380",
-              "artifact_file": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380.pdf",
-              "published_on": "2026-03-25",
-              "retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-              "retrieval_note": "Local receipt/hash verification of Library libfile_5735c693e6388191bf3805caf0ca5a72; MOWI immutable original from prior libfile_44dd24587234819185dab8d54fc7589d; not an invented original HTTP observation"
-            },
-            "page": 186
-          },
-          "opening_provider_asset_control": {
-            "record_id": "MOWI.OL-2024-assets-control",
-            "provider_assets": 8554700000.0,
-            "primary_assets": 8554700000.000001,
-            "difference": -9.5367431640625e-07,
-            "rounding_tolerance": 50000.0,
-            "source": {
-              "id": "MOWI",
-              "ticker": "MOWI.OL",
-              "title": "MOWI AR2025",
-              "url": "https://mowi.com/wp-content/uploads/2025/05/Mowi-Annual-Report-2025.pdf",
-              "sha256": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380",
-              "artifact_file": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380.pdf",
-              "published_on": "2026-03-25",
-              "retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-              "retrieval_note": "Local receipt/hash verification of Library libfile_5735c693e6388191bf3805caf0ca5a72; MOWI immutable original from prior libfile_44dd24587234819185dab8d54fc7589d; not an invented original HTTP observation"
-            },
-            "page": 186
-          },
-          "available_on": "2026-03-25"
-        }
-      },
-      "leverage_input_status": "Withheld: selected debt needs compatible adjacent asset/debt controls"
-    },
     "2025": {
       "f_score": null,
       "f_score_partial": 5,
-      "signals_assessable": 8,
+      "signals_assessable": 6,
       "signals": {
         "F1_positive_roa": 1,
         "F2_positive_cfo": 1,
@@ -130,15 +16,15 @@
         "F5_leverage_decreasing": 0,
         "F6_liquidity_improving": 1,
         "F7_no_dilution": null,
-        "F8_gross_margin_improving": 0,
-        "F9_asset_turnover_improving": 0
+        "F8_gross_margin_improving": null,
+        "F9_asset_turnover_improving": null
       },
-      "interpretation": "Not assessable (8 of 9 signals)",
+      "interpretation": "Not assessable (6 of 9 signals)",
       "roa": 0.0839,
       "cfo_to_assets": 0.1018,
       "current_ratio": 2.93,
-      "gross_margin": 0.4868,
-      "asset_turnover": 0.6057,
+      "gross_margin": null,
+      "asset_turnover": null,
       "period_basis": "annual signals; source proxies and turnover convention disclosed",
       "turnover_convention": "average total assets (Table1); paper prose uses opening assets, not uniquely settled",
       "input_proxies": [
@@ -176,8 +62,8 @@
         "gross_equity_issuance": null,
         "gross_profit": "Gross Profit",
         "prior_gross_profit": "Gross Profit",
-        "revenue": "Total Revenue",
-        "prior_revenue": "Total Revenue"
+        "revenue": null,
+        "prior_revenue": null
       },
       "debt_input_audit": {
         "2025": {
@@ -288,7 +174,7 @@
     "2024": {
       "f_score": null,
       "f_score_partial": 3,
-      "signals_assessable": 7,
+      "signals_assessable": 5,
       "signals": {
         "F1_positive_roa": 1,
         "F2_positive_cfo": 1,
@@ -297,15 +183,15 @@
         "F5_leverage_decreasing": null,
         "F6_liquidity_improving": 0,
         "F7_no_dilution": null,
-        "F8_gross_margin_improving": 0,
-        "F9_asset_turnover_improving": 0
+        "F8_gross_margin_improving": null,
+        "F9_asset_turnover_improving": null
       },
-      "interpretation": "Not assessable (7 of 9 signals)",
+      "interpretation": "Not assessable (5 of 9 signals)",
       "roa": 0.0569,
       "cfo_to_assets": 0.1113,
       "current_ratio": 2.9127,
-      "gross_margin": 0.4971,
-      "asset_turnover": 0.6629,
+      "gross_margin": null,
+      "asset_turnover": null,
       "period_basis": "annual signals; source proxies and turnover convention disclosed",
       "turnover_convention": "average total assets (Table1); paper prose uses opening assets, not uniquely settled",
       "input_proxies": [
@@ -341,8 +227,8 @@
         "gross_equity_issuance": null,
         "gross_profit": "Gross Profit",
         "prior_gross_profit": "Gross Profit",
-        "revenue": "Total Revenue",
-        "prior_revenue": "Total Revenue"
+        "revenue": null,
+        "prior_revenue": null
       },
       "debt_input_audit": {
         "2024": {
@@ -402,7 +288,7 @@
     "2023": {
       "f_score": null,
       "f_score_partial": 4,
-      "signals_assessable": 5,
+      "signals_assessable": 4,
       "signals": {
         "F1_positive_roa": 1,
         "F2_positive_cfo": 1,
@@ -411,15 +297,15 @@
         "F5_leverage_decreasing": null,
         "F6_liquidity_improving": 1,
         "F7_no_dilution": null,
-        "F8_gross_margin_improving": 0,
+        "F8_gross_margin_improving": null,
         "F9_asset_turnover_improving": null
       },
-      "interpretation": "Not assessable (5 of 9 signals)",
+      "interpretation": "Not assessable (4 of 9 signals)",
       "roa": 0.059,
       "cfo_to_assets": 0.1317,
       "current_ratio": 3.1463,
-      "gross_margin": 0.4996,
-      "asset_turnover": 0.6948,
+      "gross_margin": null,
+      "asset_turnover": null,
       "period_basis": "annual signals; source proxies and turnover convention disclosed",
       "turnover_convention": "average total assets (Table1); paper prose uses opening assets, not uniquely settled",
       "input_proxies": [
@@ -453,8 +339,8 @@
         "gross_equity_issuance": null,
         "gross_profit": "Gross Profit",
         "prior_gross_profit": "Gross Profit",
-        "revenue": "Total Revenue",
-        "prior_revenue": "Total Revenue"
+        "revenue": null,
+        "prior_revenue": null
       },
       "debt_input_audit": {},
       "leverage_input_status": "Exact provider maturity rows required; generic Current Debt/leases are not aliases"
@@ -478,7 +364,7 @@
       "roa": null,
       "cfo_to_assets": null,
       "current_ratio": 2.3441,
-      "gross_margin": 0.5533,
+      "gross_margin": null,
       "asset_turnover": null,
       "period_basis": "annual signals; source proxies and turnover convention disclosed",
       "turnover_convention": "average total assets (Table1); paper prose uses opening assets, not uniquely settled",
@@ -513,7 +399,7 @@
         "gross_equity_issuance": null,
         "gross_profit": "Gross Profit",
         "prior_gross_profit": null,
-        "revenue": "Total Revenue",
+        "revenue": null,
         "prior_revenue": null
       },
       "debt_input_audit": {},
@@ -524,12 +410,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
-    "snapshot_id": "5012ea0890e838ac53ea",
+    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
+    "snapshot_id": "2106d11be7045c520e4f",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-04T23:55:31.038078+00:00",
+        "source_fetched_at": "2026-12-12T08:44:51.410057+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -555,14 +441,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "86ed8ec54845165aeed636f4bedbf346929717766eed0672f895f261261b88af",
-          "income_stmt.parquet": "cdaae2fbd303911d024ad6bfa2339a4e268f88b21b7f9781a9c73cf8525529c2",
+          "income_stmt.parquet": "bee899b8978d2a26dfebe66fb80b732b0a3b117c6113641dc30206ca4e29da6a",
           "cash_flow.parquet": "64c81b0ba56606135661d32e87cd24fbdb282a26a0182f25b3b19a9fc216b466",
-          "prices.parquet": "4e946f0de22c0867820c19bbe1251b668471be45f7a9713e445e71aa20a847e6"
+          "prices.parquet": "a3d76c5de062d9271d98bafc895fb5914b561b56e88672570b5be17fe2a61579"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-04T23:55:31.608293+00:00",
+        "source_fetched_at": "2026-12-12T08:44:52.017374+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -594,14 +480,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "103a0a681a57c471db1c83ee522c27deff8bd05331f60117a9ea4f4949929fe8",
-          "quarterly_income_stmt.parquet": "c86a0a0344dabb441b79f665130e4375d90a5d33c46c2bcd5b53074bd0e85a20",
+          "quarterly_income_stmt.parquet": "acff61c85240d994ae7d7d567daa180b87773f631e8752c319d23bf3916981dc",
           "quarterly_cash_flow.parquet": "4a80c2ff490fa8f76eb685a839001f32a023c616ac74d50af06c7c727cec43b9"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 65,
+    "statement_age_days": 73,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -636,8 +522,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "EUR",
-        "rate": 0.09306000173091888,
-        "observed_at": "2026-12-04T23:55:31.210203+00:00",
+        "rate": 0.09337600320577621,
+        "observed_at": "2026-12-12T08:44:51.531338+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -662,7 +548,7 @@
     "debt_inputs": {
       "status": "qualified-selected-debt",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-04T23:55:31.627173+00:00",
+      "evaluation_as_of": "2026-12-12T08:44:52.034688+00:00",
       "ticker": "MOWI.OL",
       "currency": "EUR",
       "unit": "currency units",
@@ -935,15 +821,6 @@
           "Long Term Capital Lease Obligation": null,
           "Current Capital Lease Obligation": null,
           "Total Debt": null
-        },
-        "LTM 2026-09": {
-          "Long Term Debt": 3105800000.0,
-          "Current Debt": 0.0,
-          "Long Term Debt And Capital Lease Obligation": 3527200000.0,
-          "Current Debt And Capital Lease Obligation": 207600000.0,
-          "Long Term Capital Lease Obligation": 421400000.0,
-          "Current Capital Lease Obligation": 207600000.0,
-          "Total Debt": 3734800000.0
         }
       },
       "provider_annual_balance_period_ends": [
@@ -1217,7 +1094,7 @@
             "sha256": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380",
             "artifact_cache_used": true,
             "source_retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-            "hash_checked_at": "2026-12-04T23:55:31.626260+00:00"
+            "hash_checked_at": "2026-12-12T08:44:52.033830+00:00"
           }
         ],
         "issues": [

@@ -1,22 +1,8 @@
 {
   "ticker": "DOFG.OL",
   "framework": "dupont",
-  "computed_at": "2026-12-04T23:55:40.743482Z",
+  "computed_at": "2026-12-12T08:45:00.362092Z",
   "periods": {
-    "LTM 2026-09": {
-      "net_profit_margin": 0.2106,
-      "asset_turnover": 0.5399,
-      "equity_multiplier": 2.0141,
-      "roe_3factor": 0.229,
-      "tax_burden": 0.8328,
-      "interest_burden": 0.8295,
-      "ebit_margin": 0.3048,
-      "roe_5factor": 0.229,
-      "net_income": 478000000.0,
-      "revenue": 2270000000.0,
-      "avg_total_assets": 4204500000.0,
-      "avg_equity": 2087500000.0
-    },
     "2025": {
       "net_profit_margin": 0.2496,
       "asset_turnover": 0.4717,
@@ -72,18 +58,32 @@
       "revenue": 944514733.0,
       "avg_total_assets": 2290000000.0,
       "avg_equity": 56000000.0
+    },
+    "2021": {
+      "net_profit_margin": null,
+      "asset_turnover": null,
+      "equity_multiplier": null,
+      "roe_3factor": null,
+      "tax_burden": null,
+      "interest_burden": null,
+      "ebit_margin": null,
+      "roe_5factor": null,
+      "net_income": null,
+      "revenue": null,
+      "avg_total_assets": null,
+      "avg_equity": null
     }
   },
   "financial_currency": "USD",
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
-    "snapshot_id": "10d1c3678e4ceda18b98",
+    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
+    "snapshot_id": "246a9bc8156c4b3f21c5",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-04T23:55:40.300452+00:00",
+        "source_fetched_at": "2026-12-12T08:44:59.927461+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -109,14 +109,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "854429c33344be2e459707d47cce4aa63c6326ad36ae1fe589cb53f7e11a64ab",
-          "income_stmt.parquet": "bac2edb6eac9de3479329aeb3956093f5a9eaef6cf8ebb44f69cf77185677563",
+          "income_stmt.parquet": "4b7ca7ec3883656b7d911c3f84f6454062424f6e11d6ebe39033e9b16321cced",
           "cash_flow.parquet": "16508de94154004c4dd877a306d2a121022c213053cdf0eeac38d91f5045adbf",
-          "prices.parquet": "7aa33c3fe2e06870da74470e8d18ae5484c114a052b48e76476d03cc2d8873f5"
+          "prices.parquet": "941baa5bb6874d36f151a88833aa68bb537a443ea924c28adc0791fa30a9211d"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-04T23:55:40.736039+00:00",
+        "source_fetched_at": "2026-12-12T08:45:00.355127+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -145,14 +145,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "d4d2e99ee0f816b4f1c1143537470a86eaea23e34ca7523517831d5ce3d200d3",
-          "quarterly_income_stmt.parquet": "df0a3db9952ce693fd9003fdda81a8270d1bf1e30c8693288657113f33ec54ea",
+          "quarterly_income_stmt.parquet": "0f20192138dd1fd92891084c082f0cf38959b1c6f27084ec7b6f043707fe0cc9",
           "quarterly_cash_flow.parquet": "e23aef6cfd32556875151fa41eae8099eab79d032f8238f5ff6417d994164315"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 65,
+    "statement_age_days": 73,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -187,8 +187,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "USD",
-        "rate": 0.1009703204035759,
-        "observed_at": "2026-12-04T23:55:40.320517+00:00",
+        "rate": 0.10055708885192871,
+        "observed_at": "2026-12-12T08:44:59.940283+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -490,7 +490,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-04T23:55:40.740123+00:00",
+      "evaluation_as_of": "2026-12-12T08:45:00.358163+00:00",
       "ticker": "DOFG.OL",
       "currency": "USD",
       "unit": "currency units",

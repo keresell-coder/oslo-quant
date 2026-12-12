@@ -1,75 +1,61 @@
 {
   "ticker": "ELK.OL",
   "framework": "dupont",
-  "computed_at": "2026-12-04T23:55:56.278955Z",
+  "computed_at": "2026-12-12T08:45:15.651105Z",
   "periods": {
-    "LTM 2026-09": {
-      "net_profit_margin": -0.0398,
-      "asset_turnover": 0.3937,
-      "equity_multiplier": 2.0792,
-      "roe_3factor": -0.0326,
-      "tax_burden": -0.7174,
-      "interest_burden": 0.6364,
-      "ebit_margin": 0.0872,
-      "roe_5factor": -0.0326,
-      "net_income": -599000000.0,
-      "revenue": 15050000000.0,
-      "avg_total_assets": 38228500000.0,
-      "avg_equity": 18386500000.0
-    },
     "2025": {
-      "net_profit_margin": -0.0404,
-      "asset_turnover": 0.3277,
+      "net_profit_margin": -0.0796,
+      "asset_turnover": 0.1664,
       "equity_multiplier": 2.025,
       "roe_3factor": -0.0268,
       "tax_burden": -1.2509,
       "interest_burden": 0.494,
-      "ebit_margin": 0.0654,
+      "ebit_margin": 0.1287,
       "roe_5factor": -0.0268,
       "net_income": -668000000.0,
-      "revenue": 16536000000.0,
+      "revenue": 8397000000.0,
       "avg_total_assets": 50456500000.0,
       "avg_equity": 24916500000.0
     },
     "2024": {
-      "net_profit_margin": 0.0274,
-      "asset_turnover": 0.3427,
+      "net_profit_margin": 0.0537,
+      "asset_turnover": 0.1749,
       "equity_multiplier": 2.0688,
       "roe_3factor": 0.0194,
       "tax_burden": 0.3198,
       "interest_burden": 0.6629,
-      "ebit_margin": 0.1293,
+      "ebit_margin": 0.2532,
       "roe_5factor": 0.0194,
       "net_income": 488000000.0,
-      "revenue": 17809000000.0,
+      "revenue": 9091000000.0,
       "avg_total_assets": 51966000000.0,
       "avg_equity": 25118500000.0
     },
     "2023": {
-      "net_profit_margin": 0.0034,
-      "asset_turnover": 0.4092,
+      "net_profit_margin": 0.0062,
+      "asset_turnover": 0.2242,
       "equity_multiplier": 1.95,
       "roe_3factor": 0.0027,
       "tax_burden": 0.025,
       "interest_burden": 0.8126,
-      "ebit_margin": 0.1677,
+      "ebit_margin": 0.306,
       "roe_5factor": 0.0027,
       "net_income": 72000000.0,
-      "revenue": 21133000000.0,
+      "revenue": 11578000000.0,
       "avg_total_assets": 51640500000.0,
       "avg_equity": 26482000000.0
     },
     "2022": {
-      "net_profit_margin": 0.2124,
-      "asset_turnover": 0.8529,
+      "net_profit_margin": 0.41,
+      "asset_turnover": 0.4418,
       "equity_multiplier": 1.843,
       "roe_3factor": 0.3338,
       "tax_burden": 0.7814,
       "interest_burden": 0.9754,
-      "ebit_margin": 0.2786,
+      "ebit_margin": 0.5379,
       "roe_5factor": 0.3338,
       "net_income": 9561000000.0,
-      "revenue": 45018000000.0,
+      "revenue": 23320000000.0,
       "avg_total_assets": 52781000000.0,
       "avg_equity": 28639000000.0
     }
@@ -78,12 +64,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "ac1ef9356a154d1888bbce7bf5d1315e",
-    "snapshot_id": "4461de7fb8f6b177715b",
+    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
+    "snapshot_id": "1a8ddea4753dd01153f3",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-04T23:55:55.797066+00:00",
+        "source_fetched_at": "2026-12-12T08:45:14.995144+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -108,14 +94,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "b084fbcd2be337a2367d8035082b5e5d2315024ff6664744ae15023412f01a8a",
-          "income_stmt.parquet": "f0e6763163559808ed863eb90ef3b1f2befb0cd48e0096f81afcdd936c3a1179",
+          "income_stmt.parquet": "c4e90581814801a79f1d39995bdffb4e2bb5175c70ac838a6a10a36d21778767",
           "cash_flow.parquet": "a8b33419c8a5d6cf1580aeb9b4048a5cd3c862a46a8c2cca2cdc48fe4b79a8ed",
-          "prices.parquet": "3834a64ec3aa6897fba0c9b00dc088daa05cc80840b24e7d1548d79c1691992b"
+          "prices.parquet": "0efdae1767704f0994ce5fb6058f321b9960b9273ba5f4202466f5e4ed70ab20"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-04T23:55:56.261018+00:00",
+        "source_fetched_at": "2026-12-12T08:45:15.494945+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-06-30",
@@ -146,14 +132,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "08f0875c244d8bbdb4f41127cb328f0811353e046eaf8eddf41d70dcff3611f4",
-          "quarterly_income_stmt.parquet": "43244ee29842808f96bd787dcfbca650655104b403fc45df4c32ea6ac9915759",
+          "quarterly_income_stmt.parquet": "6069cbf17792cbafee4cd517b2584b7ecae6c4c19a05ce6b7f3b98993decd8aa",
           "quarterly_cash_flow.parquet": "9e2b03b2432a9e4b4a50ef62e66dd813baad46d9411a52bb6eb75ee074b3ff6d"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 65,
+    "statement_age_days": 73,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -189,7 +175,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-12-04T23:55:55.835206+00:00",
+        "observed_at": "2026-12-12T08:45:15.007096+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -214,7 +200,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-04T23:55:56.275272+00:00",
+      "evaluation_as_of": "2026-12-12T08:45:15.647363+00:00",
       "ticker": "ELK.OL",
       "currency": "NOK",
       "unit": "currency units",

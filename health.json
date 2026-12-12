@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "snapshot_id": "ac1ef9356a154d1888bbce7bf5d1315e",
-  "generated_at": "2026-12-04T23:56:02.994675+00:00",
+  "snapshot_id": "059dbc142e374f7cb037616be2c7e7d8",
+  "generated_at": "2026-12-12T08:45:21.597349+00:00",
   "status": "degraded",
-  "source_fetched_at": "2026-12-04T23:55:31.038078+00:00",
+  "source_fetched_at": "2026-12-12T08:44:51.410057+00:00",
   "market_data_as_of": null,
   "expected_session": null,
   "data_kind": "financial-statements",
@@ -90,8 +90,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "EUR",
-          "rate": 0.09306000173091888,
-          "observed_at": "2026-12-04T23:55:31.210203+00:00",
+          "rate": 0.09337600320577621,
+          "observed_at": "2026-12-12T08:44:51.531338+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -111,9 +111,9 @@
       "ticker": "MOWI.OL",
       "status": "current",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:31.038078+00:00",
+      "source_fetched_at": "2026-12-12T08:44:51.410057+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -192,7 +192,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:55:32.793367+00:00",
+          "observed_at": "2026-12-12T08:44:53.037554+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -212,9 +212,9 @@
       "ticker": "SALM.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:32.772794+00:00",
+      "source_fetched_at": "2026-12-12T08:44:53.025775+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -293,7 +293,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:55:34.486179+00:00",
+          "observed_at": "2026-12-12T08:44:54.395507+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -313,9 +313,9 @@
       "ticker": "ORK.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:34.467651+00:00",
+      "source_fetched_at": "2026-12-12T08:44:54.384546+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -393,8 +393,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.1009703204035759,
-          "observed_at": "2026-12-04T23:55:35.817686+00:00",
+          "rate": 0.10055708885192871,
+          "observed_at": "2026-12-12T08:44:55.854928+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -414,9 +414,9 @@
       "ticker": "FRO.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:35.796039+00:00",
+      "source_fetched_at": "2026-12-12T08:44:55.843074+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -495,7 +495,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:55:37.429351+00:00",
+          "observed_at": "2026-12-12T08:44:57.473415+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -515,9 +515,9 @@
       "ticker": "KOG.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:37.409698+00:00",
+      "source_fetched_at": "2026-12-12T08:44:57.461409+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -596,7 +596,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:55:38.622660+00:00",
+          "observed_at": "2026-12-12T08:44:58.627962+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -616,9 +616,9 @@
       "ticker": "VEND.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:38.603247+00:00",
+      "source_fetched_at": "2026-12-12T08:44:58.615097+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -696,8 +696,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.1009703204035759,
-          "observed_at": "2026-12-04T23:55:40.320517+00:00",
+          "rate": 0.10055708885192871,
+          "observed_at": "2026-12-12T08:44:59.940283+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -717,9 +717,9 @@
       "ticker": "DOFG.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:40.300452+00:00",
+      "source_fetched_at": "2026-12-12T08:44:59.927461+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -797,8 +797,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.1009703204035759,
-          "observed_at": "2026-12-04T23:55:41.485250+00:00",
+          "rate": 0.10055708885192871,
+          "observed_at": "2026-12-12T08:45:01.190799+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -818,9 +818,9 @@
       "ticker": "BORR.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:41.457118+00:00",
+      "source_fetched_at": "2026-12-12T08:45:01.133895+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -898,8 +898,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.1009703204035759,
-          "observed_at": "2026-12-04T23:55:42.898227+00:00",
+          "rate": 0.10055708885192871,
+          "observed_at": "2026-12-12T08:45:02.490653+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -919,9 +919,9 @@
       "ticker": "COSH.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:42.878111+00:00",
+      "source_fetched_at": "2026-12-12T08:45:02.452590+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -999,8 +999,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.1009703204035759,
-          "observed_at": "2026-12-04T23:55:44.338318+00:00",
+          "rate": 0.10055708885192871,
+          "observed_at": "2026-12-12T08:45:03.797506+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1020,9 +1020,9 @@
       "ticker": "ODL.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:44.317841+00:00",
+      "source_fetched_at": "2026-12-12T08:45:03.784539+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1100,8 +1100,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "EUR",
-          "rate": 0.09306000173091888,
-          "observed_at": "2026-12-04T23:55:45.485340+00:00",
+          "rate": 0.09337600320577621,
+          "observed_at": "2026-12-12T08:45:05.023677+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1121,9 +1121,9 @@
       "ticker": "CADLR.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:45.463646+00:00",
+      "source_fetched_at": "2026-12-12T08:45:05.011469+00:00",
       "latest_statement_period_end": "2026-06-30",
-      "statement_age_days": 157,
+      "statement_age_days": 165,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1201,8 +1201,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.1009703204035759,
-          "observed_at": "2026-12-04T23:55:46.709803+00:00",
+          "rate": 0.10055708885192871,
+          "observed_at": "2026-12-12T08:45:06.340318+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1222,9 +1222,9 @@
       "ticker": "HAFNI.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:46.689186+00:00",
+      "source_fetched_at": "2026-12-12T08:45:06.328554+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1302,8 +1302,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "SEK",
-          "rate": 1.0435999631881714,
-          "observed_at": "2026-12-04T23:55:48.056704+00:00",
+          "rate": 1.048699975013733,
+          "observed_at": "2026-12-12T08:45:07.810479+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1323,9 +1323,9 @@
       "ticker": "PUBLI.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:47.925011+00:00",
+      "source_fetched_at": "2026-12-12T08:45:07.689308+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1404,7 +1404,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:55:49.894566+00:00",
+          "observed_at": "2026-12-12T08:45:09.772097+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1424,9 +1424,9 @@
       "ticker": "SCATC.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:49.875098+00:00",
+      "source_fetched_at": "2026-12-12T08:45:09.760758+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1505,7 +1505,7 @@
           "from": "USD",
           "to": "USD",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:55:51.415389+00:00",
+          "observed_at": "2026-12-12T08:45:11.180035+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1525,9 +1525,9 @@
       "ticker": "VSAT",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:51.389797+00:00",
+      "source_fetched_at": "2026-12-12T08:45:11.168523+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1647,8 +1647,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.1009703204035759,
-          "observed_at": "2026-12-04T23:55:52.743758+00:00",
+          "rate": 0.10055708885192871,
+          "observed_at": "2026-12-12T08:45:12.479435+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1843,200 +1843,26 @@
           "generic free cash flow"
         ],
         "provider_virtual_current": {
-          "income_stmt": {
-            "LTM 2026-09": {
-              "Tax Effect Of Unusual Items": -440660.0,
-              "Tax Rate For Calcs": 0.9009809999999999,
-              "Normalized EBITDA": 107539000.0,
-              "Total Unusual Items": -2003000.0,
-              "Total Unusual Items Excluding Goodwill": -2003000.0,
-              "Net Income From Continuing Operation Net Minority Interest": 58175000.0,
-              "Reconciled Depreciation": 45195000.0,
-              "Reconciled Cost Of Revenue": 382098000.0,
-              "EBITDA": 105536000.0,
-              "EBIT": 60341000.0,
-              "Net Interest Income": -4150000.0,
-              "Interest Expense": 4150000.0,
-              "Interest Income": null,
-              "Normalized Income": 59737340.0,
-              "Net Income From Continuing And Discontinued Operation": 58175000.0,
-              "Total Expenses": 752679000.0,
-              "Rent Expense Supplemental": null,
-              "Total Operating Income As Reported": 61305000.0,
-              "Diluted NI Availto Com Stockholders": 58175000.0,
-              "Net Income Common Stockholders": 58175000.0,
-              "Otherunder Preferred Stock Dividend": 0.0,
-              "Net Income": 58175000.0,
-              "Net Income Including Noncontrolling Interests": 58173000.0,
-              "Net Income Continuous Operations": 58173000.0,
-              "Tax Provision": -1982000.0,
-              "Pretax Income": 56191000.0,
-              "Special Income Charges": -2003000.0,
-              "Impairment Of Capital Assets": 2003000.0,
-              "Net Non Operating Interest Income Expense": -4150000.0,
-              "Total Other Finance Cost": null,
-              "Interest Expense Non Operating": 4150000.0,
-              "Interest Income Non Operating": null,
-              "Operating Income": 63307000.0,
-              "Operating Expense": 370581000.0,
-              "Other Operating Expenses": 99343000.0,
-              "Depreciation And Amortization In Income Statement": 45195000.0,
-              "Amortization": 20515000.0,
-              "Depreciation Income Statement": 24680000.0,
-              "Selling General And Administration": null,
-              "General And Administrative Expense": null,
-              "Rent And Landing Fees": null,
-              "Gross Profit": 433888000.0,
-              "Cost Of Revenue": 382098000.0,
-              "Total Revenue": 815985000.0,
-              "Operating Revenue": 815985000.0
-            }
-          },
-          "balance_sheet": {
-            "LTM 2026-09": {
-              "Treasury Shares Number": null,
-              "Ordinary Shares Number": 197387005.0,
-              "Share Issued": 197387005.0,
-              "Total Debt": 150173000.0,
-              "Tangible Book Value": 527400000.0,
-              "Invested Capital": 837626000.0,
-              "Working Capital": 486358000.0,
-              "Net Tangible Assets": 527400000.0,
-              "Capital Lease Obligations": 46892000.0,
-              "Common Stock Equity": 734345000.0,
-              "Total Capitalization": 837626000.0,
-              "Total Equity Gross Minority Interest": 734345000.0,
-              "Stockholders Equity": 734345000.0,
-              "Other Equity Interest": 395126000.0,
-              "Treasury Stock": 2000.0,
-              "Retained Earnings": null,
-              "Additional Paid In Capital": 338897000.0,
-              "Capital Stock": 324000.0,
-              "Common Stock": 324000.0,
-              "Total Liabilities Net Minority Interest": 353493000.0,
-              "Total Non Current Liabilities Net Minority Interest": 144856000.0,
-              "Other Non Current Liabilities": null,
-              "Non Current Pension And Other Postretirement Benefit Plans": 861000.0,
-              "Non Current Deferred Taxes Liabilities": 3863000.0,
-              "Long Term Debt And Capital Lease Obligation": 140132000.0,
-              "Long Term Capital Lease Obligation": 36851000.0,
-              "Long Term Debt": 103281000.0,
-              "Current Liabilities": 208637000.0,
-              "Other Current Liabilities": 140401000.0,
-              "Current Debt And Capital Lease Obligation": 10041000.0,
-              "Current Capital Lease Obligation": 10041000.0,
-              "Pensionand Other Post Retirement Benefit Plans Current": null,
-              "Current Provisions": null,
-              "Payables": 58195000.0,
-              "Total Tax Payable": 3343000.0,
-              "Accounts Payable": 54852000.0,
-              "Total Assets": 1087838000.0,
-              "Total Non Current Assets": 392844000.0,
-              "Other Non Current Assets": 78030000.0,
-              "Non Current Prepaid Assets": null,
-              "Non Current Deferred Taxes Assets": 23631000.0,
-              "Investmentin Financial Assets": null,
-              "Financial Assets Designatedas Fair Value Through Profitor Loss Total": null,
-              "Long Term Equity Investment": 0.0,
-              "Investmentsin Joint Venturesat Cost": 0.0,
-              "Investmentsin Subsidiariesat Cost": null,
-              "Goodwill And Other Intangible Assets": 206945000.0,
-              "Other Intangible Assets": 105647000.0,
-              "Goodwill": 101298000.0,
-              "Net PPE": 84238000.0,
-              "Accumulated Depreciation": null,
-              "Gross PPE": 84238000.0,
-              "Other Properties": 84238000.0,
-              "Machinery Furniture Equipment": null,
-              "Buildings And Improvements": null,
-              "Properties": null,
-              "Current Assets": 694995000.0,
-              "Other Current Assets": 1000.0,
-              "Restricted Cash": null,
-              "Inventory": 235639000.0,
-              "Other Inventories": null,
-              "Finished Goods": null,
-              "Work In Process": null,
-              "Raw Materials": null,
-              "Other Receivables": 28542000.0,
-              "Accounts Receivable": 164018000.0,
-              "Allowance For Doubtful Accounts Receivable": null,
-              "Gross Accounts Receivable": null,
-              "Cash Cash Equivalents And Short Term Investments": 266795000.0,
-              "Other Short Term Investments": null,
-              "Cash And Cash Equivalents": 266795000.0,
-              "Cash Equivalents": null,
-              "Cash Financial": null
-            }
-          },
-          "cash_flow": {
-            "LTM 2026-09": {
-              "Free Cash Flow": -12829000.0,
-              "Repurchase Of Capital Stock": -13743000.0,
-              "Repayment Of Debt": 0.0,
-              "Issuance Of Debt": 0.0,
-              "Issuance Of Capital Stock": 0.0,
-              "Capital Expenditure": -52766000.0,
-              "End Cash Position": 1129968000.0,
-              "Other Cash Adjustment Outside Changein Cash": null,
-              "Beginning Cash Position": 1172083000.0,
-              "Effect Of Exchange Rate Changes": 6099000.0,
-              "Changes In Cash": -48215000.0,
-              "Financing Cash Flow": -35387000.0,
-              "Net Other Financing Charges": null,
-              "Interest Paid Cff": -11447000.0,
-              "Net Common Stock Issuance": -13743000.0,
-              "Common Stock Payments": -13743000.0,
-              "Common Stock Issuance": 0.0,
-              "Net Issuance Payments Of Debt": 0.0,
-              "Net Short Term Debt Issuance": null,
-              "Short Term Debt Payments": null,
-              "Short Term Debt Issuance": null,
-              "Net Long Term Debt Issuance": 0.0,
-              "Long Term Debt Payments": 0.0,
-              "Long Term Debt Issuance": 0.0,
-              "Investing Cash Flow": -52765000.0,
-              "Net Other Investing Changes": null,
-              "Dividends Received Cfi": null,
-              "Net Business Purchase And Sale": 0.0,
-              "Purchase Of Business": 0.0,
-              "Net Intangibles Purchase And Sale": null,
-              "Purchase Of Intangibles": null,
-              "Capital Expenditure Reported": -52766000.0,
-              "Operating Cash Flow": 39937000.0,
-              "Taxes Refund Paid": -4986000.0,
-              "Interest Received Cfo": 8536000.0,
-              "Interest Paid Cfo": null,
-              "Change In Working Capital": -147963000.0,
-              "Change In Other Current Assets": null,
-              "Change In Prepaid Assets": null,
-              "Change In Inventory": -147963000.0,
-              "Other Non Cash Items": 4150000.0,
-              "Stock Based Compensation": 19447000.0,
-              "Depreciation And Amortization": 45195000.0,
-              "Amortization Cash Flow": 20515000.0,
-              "Depreciation": 24680000.0,
-              "Pension And Employee Benefit Expense": null,
-              "Net Income From Continuing Operations": 56191000.0
-            }
-          }
+          "income_stmt": {},
+          "balance_sheet": {},
+          "cash_flow": {}
         },
         "provider_comparisons": [
           {
             "primary_record_id": "totalRevenue-ttm-2026-09",
             "primary_value": 815987000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 815985000.0,
-            "difference": -2000.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "grossProfit-ttm-2026-09",
             "primary_value": 433889000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 433888000.0,
-            "difference": -1000.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
@@ -2052,36 +1878,36 @@
           {
             "primary_record_id": "operatingIncome-ttm-2026-09",
             "primary_value": 61305000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 63307000.0,
-            "difference": 2002000.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "pretaxIncome-ttm-2026-09",
             "primary_value": 56192000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 56191000.0,
-            "difference": -1000.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "netIncome-ttm-2026-09",
             "primary_value": 58174000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 58175000.0,
-            "difference": 1000.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "operatingCashFlow-ttm-2026-09",
             "primary_value": 39938000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 39937000.0,
-            "difference": -1000.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
@@ -2106,61 +1932,61 @@
           {
             "primary_record_id": "cash-2026-09-30",
             "primary_value": 266795000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 266795000.0,
-            "difference": 0.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "currentAssets-2026-09-30",
             "primary_value": 694995000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 694995000.0,
-            "difference": 0.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "totalAssets-2026-09-30",
             "primary_value": 1087838000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 1087838000.0,
-            "difference": 0.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "commonEquity-2026-09-30",
             "primary_value": 734346000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 734345000.0,
-            "difference": -1000.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "currentLiabilities-2026-09-30",
             "primary_value": 208637000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 208637000.0,
-            "difference": 0.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "totalLiabilities-2026-09-30",
             "primary_value": 353493000,
-            "provider_period": "LTM 2026-09",
-            "provider_value": 353493000.0,
-            "difference": 0.0,
+            "provider_period": null,
+            "provider_value": null,
+            "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
             "scope_verification": "Primary mapping reviewed; provider definition not independently confirmed"
           },
           {
             "primary_record_id": "retainedEarnings-2026-09-30",
             "primary_value": 335403000,
-            "provider_period": "LTM 2026-09",
+            "provider_period": null,
             "provider_value": null,
             "difference": null,
             "reason": "Explicit selected primary current period; not an unlabeled provider overwrite",
@@ -2185,9 +2011,9 @@
       "ticker": "NOD.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:52.723794+00:00",
+      "source_fetched_at": "2026-12-12T08:45:12.467452+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2265,8 +2091,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.1009703204035759,
-          "observed_at": "2026-12-04T23:55:54.172171+00:00",
+          "rate": 0.10055708885192871,
+          "observed_at": "2026-12-12T08:45:13.584892+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2286,9 +2112,9 @@
       "ticker": "CMBTO.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:54.096164+00:00",
+      "source_fetched_at": "2026-12-12T08:45:13.573430+00:00",
       "latest_statement_period_end": "2026-06-30",
-      "statement_age_days": 157,
+      "statement_age_days": 165,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2367,7 +2193,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:55:55.835206+00:00",
+          "observed_at": "2026-12-12T08:45:15.007096+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2387,9 +2213,9 @@
       "ticker": "ELK.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:55.797066+00:00",
+      "source_fetched_at": "2026-12-12T08:45:14.995144+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2468,7 +2294,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:55:57.421433+00:00",
+          "observed_at": "2026-12-12T08:45:16.796070+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2488,9 +2314,9 @@
       "ticker": "BRG.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:57.401999+00:00",
+      "source_fetched_at": "2026-12-12T08:45:16.784896+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2568,8 +2394,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "EUR",
-          "rate": 0.09306000173091888,
-          "observed_at": "2026-12-04T23:55:59.204400+00:00",
+          "rate": 0.09337600320577621,
+          "observed_at": "2026-12-12T08:45:18.285107+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2589,9 +2415,9 @@
       "ticker": "KIT.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:55:59.184407+00:00",
+      "source_fetched_at": "2026-12-12T08:45:18.272802+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2670,7 +2496,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:56:00.636411+00:00",
+          "observed_at": "2026-12-12T08:45:19.564035+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2690,9 +2516,9 @@
       "ticker": "NORBT.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:56:00.617037+00:00",
+      "source_fetched_at": "2026-12-12T08:45:19.552803+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2771,7 +2597,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-04T23:56:02.401010+00:00",
+          "observed_at": "2026-12-12T08:45:20.855432+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2791,9 +2617,9 @@
       "ticker": "TEL.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-04T23:56:02.381927+00:00",
+      "source_fetched_at": "2026-12-12T08:45:20.844080+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 65,
+      "statement_age_days": 73,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2813,6 +2639,6 @@
     "Primary ledgers verify selected annual line items only; no whole-report verification is implied.",
     "180 days is a disclosed statement-age warning, not a regulatory filing deadline."
   ],
-  "last_good_snapshot_id": "ac1ef9356a154d1888bbce7bf5d1315e",
+  "last_good_snapshot_id": "059dbc142e374f7cb037616be2c7e7d8",
   "published_content_retained": false
 }
