@@ -1,14 +1,14 @@
 {
   "status": "qualified-selected-debt",
   "contract_version": "2026-10-25-debt-v1",
-  "evaluation_as_of": "2026-12-12T08:44:52.034688+00:00",
+  "evaluation_as_of": "2026-12-18T21:08:42.678155+00:00",
   "ticker": "MOWI.OL",
   "currency": "EUR",
   "unit": "currency units",
   "periods": {
     "2025": {
-      "current_maturities": 149900000.0,
       "noncurrent_long_term": 2790100000.0,
+      "current_maturities": 149900000.0,
       "source_records": [
         "MOWI.OL-2025-current_maturities",
         "MOWI.OL-2025-noncurrent_long_term"
@@ -58,8 +58,8 @@
       "available_on": "2026-03-25"
     },
     "2024": {
-      "current_maturities": 200000000.0,
       "noncurrent_long_term": 1957300000.0,
+      "current_maturities": 200000000.0,
       "source_records": [
         "MOWI.OL-2024-current_maturities",
         "MOWI.OL-2024-noncurrent_long_term"
@@ -274,6 +274,15 @@
       "Long Term Capital Lease Obligation": null,
       "Current Capital Lease Obligation": null,
       "Total Debt": null
+    },
+    "LTM 2026-09": {
+      "Long Term Debt": 3105800000.0,
+      "Current Debt": 0.0,
+      "Long Term Debt And Capital Lease Obligation": 3527200000.0,
+      "Current Debt And Capital Lease Obligation": 207600000.0,
+      "Long Term Capital Lease Obligation": 421400000.0,
+      "Current Capital Lease Obligation": 207600000.0,
+      "Total Debt": 3734800000.0
     }
   },
   "provider_annual_balance_period_ends": [
@@ -547,7 +556,7 @@
         "sha256": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380",
         "artifact_cache_used": true,
         "source_retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-        "hash_checked_at": "2026-12-12T08:44:52.033830+00:00"
+        "hash_checked_at": "2026-12-18T21:08:42.677293+00:00"
       }
     ],
     "issues": [

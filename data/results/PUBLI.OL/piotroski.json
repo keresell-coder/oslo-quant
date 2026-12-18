@@ -1,133 +1,13 @@
 {
   "ticker": "PUBLI.OL",
   "framework": "piotroski",
-  "computed_at": "2026-12-12T08:45:08.627391+00:00",
+  "computed_at": "2026-12-18T21:08:56.843945+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
-    "2025": {
-      "f_score": null,
-      "f_score_partial": 4,
-      "signals_assessable": 6,
-      "signals": {
-        "F1_positive_roa": 1,
-        "F2_positive_cfo": 1,
-        "F3_roa_increasing": 1,
-        "F4_accruals_quality": 1,
-        "F5_leverage_decreasing": null,
-        "F6_liquidity_improving": 0,
-        "F7_no_dilution": 0,
-        "F8_gross_margin_improving": null,
-        "F9_asset_turnover_improving": null
-      },
-      "interpretation": "Not assessable (6 of 9 signals)",
-      "roa": 0.0404,
-      "cfo_to_assets": 0.0689,
-      "current_ratio": 0.684,
-      "gross_margin": null,
-      "asset_turnover": null,
-      "period_basis": "annual signals; source proxies and turnover convention disclosed",
-      "turnover_convention": "average total assets (Table1); paper prose uses opening assets, not uniquely settled",
-      "input_proxies": [
-        "Net Income proxy for pre-extraordinary income",
-        "Gross reported equity cash proceeds proxy; noncash issuance is not established by this row"
-      ],
-      "signal_definitions": {
-        "F7_no_dilution": "Legacy key: no gross reported equity cash proceeds (proxy); noncash issuance not established; share-count/net-issuance proxies are not used"
-      },
-      "denominators": {
-        "opening_assets": 11610973433.0,
-        "prior_opening_assets": 8374140317.0,
-        "average_assets": 31699529518.0,
-        "prior_average_assets": 9992556875.0
-      },
-      "source_rows": {
-        "assets": "Total Assets",
-        "opening_assets": "Total Assets",
-        "prior_opening_assets": "Total Assets",
-        "income": "Net Income",
-        "prior_income": "Net Income",
-        "cfo": "Operating Cash Flow",
-        "long_debt": "Long Term Debt",
-        "current_portion": null,
-        "prior_long_debt": "Long Term Debt",
-        "prior_current_portion": null,
-        "current_assets": "Current Assets",
-        "current_liabilities": "Current Liabilities",
-        "prior_current_assets": "Current Assets",
-        "prior_current_liabilities": "Current Liabilities",
-        "gross_equity_issuance": "Issuance Of Capital Stock",
-        "gross_profit": "Gross Profit",
-        "prior_gross_profit": "Gross Profit",
-        "revenue": null,
-        "prior_revenue": null
-      },
-      "debt_input_audit": {},
-      "leverage_input_status": "Exact provider maturity rows required; generic Current Debt/leases are not aliases"
-    },
-    "2024": {
-      "f_score": null,
-      "f_score_partial": 5,
-      "signals_assessable": 6,
-      "signals": {
-        "F1_positive_roa": 1,
-        "F2_positive_cfo": 1,
-        "F3_roa_increasing": 1,
-        "F4_accruals_quality": 1,
-        "F5_leverage_decreasing": null,
-        "F6_liquidity_improving": 1,
-        "F7_no_dilution": 0,
-        "F8_gross_margin_improving": null,
-        "F9_asset_turnover_improving": null
-      },
-      "interpretation": "Not assessable (6 of 9 signals)",
-      "roa": 0.0012,
-      "cfo_to_assets": 0.0543,
-      "current_ratio": 3.4433,
-      "gross_margin": null,
-      "asset_turnover": null,
-      "period_basis": "annual signals; source proxies and turnover convention disclosed",
-      "turnover_convention": "average total assets (Table1); paper prose uses opening assets, not uniquely settled",
-      "input_proxies": [
-        "Net Income proxy for pre-extraordinary income",
-        "Gross reported equity cash proceeds proxy; noncash issuance is not established by this row"
-      ],
-      "signal_definitions": {
-        "F7_no_dilution": "Legacy key: no gross reported equity cash proceeds (proxy); noncash issuance not established; share-count/net-issuance proxies are not used"
-      },
-      "denominators": {
-        "opening_assets": 8374140317.0,
-        "prior_opening_assets": 10314930802.0,
-        "average_assets": 9992556875.0,
-        "prior_average_assets": 9344535559.0
-      },
-      "source_rows": {
-        "assets": "Total Assets",
-        "opening_assets": "Total Assets",
-        "prior_opening_assets": "Total Assets",
-        "income": "Net Income",
-        "prior_income": "Net Income",
-        "cfo": "Operating Cash Flow",
-        "long_debt": "Long Term Debt",
-        "current_portion": null,
-        "prior_long_debt": "Long Term Debt",
-        "prior_current_portion": null,
-        "current_assets": "Current Assets",
-        "current_liabilities": "Current Liabilities",
-        "prior_current_assets": "Current Assets",
-        "prior_current_liabilities": "Current Liabilities",
-        "gross_equity_issuance": "Issuance Of Capital Stock",
-        "gross_profit": "Gross Profit",
-        "prior_gross_profit": "Gross Profit",
-        "revenue": null,
-        "prior_revenue": null
-      },
-      "debt_input_audit": {},
-      "leverage_input_status": "Exact provider maturity rows required; generic Current Debt/leases are not aliases"
-    },
     "2023": {
       "f_score": null,
       "f_score_partial": 3,
-      "signals_assessable": 5,
+      "signals_assessable": 6,
       "signals": {
         "F1_positive_roa": 0,
         "F2_positive_cfo": 1,
@@ -136,15 +16,15 @@
         "F5_leverage_decreasing": null,
         "F6_liquidity_improving": 0,
         "F7_no_dilution": 1,
-        "F8_gross_margin_improving": null,
+        "F8_gross_margin_improving": 0,
         "F9_asset_turnover_improving": null
       },
-      "interpretation": "Not assessable (5 of 9 signals)",
+      "interpretation": "Not assessable (6 of 9 signals)",
       "roa": -0.0857,
       "cfo_to_assets": 0.0416,
       "current_ratio": 0.0647,
-      "gross_margin": null,
-      "asset_turnover": null,
+      "gross_margin": 0.8532,
+      "asset_turnover": 0.0617,
       "period_basis": "annual signals; source proxies and turnover convention disclosed",
       "turnover_convention": "average total assets (Table1); paper prose uses opening assets, not uniquely settled",
       "input_proxies": [
@@ -178,8 +58,8 @@
         "gross_equity_issuance": "Issuance Of Capital Stock",
         "gross_profit": "Gross Profit",
         "prior_gross_profit": "Gross Profit",
-        "revenue": null,
-        "prior_revenue": null
+        "revenue": "Total Revenue",
+        "prior_revenue": "Total Revenue"
       },
       "debt_input_audit": {},
       "leverage_input_status": "Exact provider maturity rows required; generic Current Debt/leases are not aliases"
@@ -203,7 +83,7 @@
       "roa": null,
       "cfo_to_assets": null,
       "current_ratio": 0.2468,
-      "gross_margin": null,
+      "gross_margin": 0.8872,
       "asset_turnover": null,
       "period_basis": "annual signals; source proxies and turnover convention disclosed",
       "turnover_convention": "average total assets (Table1); paper prose uses opening assets, not uniquely settled",
@@ -238,8 +118,8 @@
         "gross_equity_issuance": "Issuance Of Capital Stock",
         "gross_profit": "Gross Profit",
         "prior_gross_profit": null,
-        "revenue": null,
-        "prior_revenue": null
+        "revenue": "Total Revenue",
+        "prior_revenue": "Total Revenue"
       },
       "debt_input_audit": {},
       "leverage_input_status": "Exact provider maturity rows required; generic Current Debt/leases are not aliases"
@@ -249,12 +129,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
-    "snapshot_id": "1bfa609c78e2f04a1b4c",
+    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
+    "snapshot_id": "828b9eca576d32cef627",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-12T08:45:07.689308+00:00",
+        "source_fetched_at": "2026-12-18T21:08:56.095295+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -280,14 +160,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "7cd4b23a437c0acf70c41268b7606e1532e79f671c2ff18614ace7afee4c1974",
-          "income_stmt.parquet": "dcdf3b13006a663618c75f69c1df5ee0ba670e1ba2404e36c7eb75335c45c968",
+          "income_stmt.parquet": "1c6ea14acad102d7b2a604c8aab992eda7c8a6123a8f810ac0865d9986bd3b21",
           "cash_flow.parquet": "def03a1b479e2496406bf3d5f01c59d1148ceaa102b61bf9487ac48598a5e62c",
-          "prices.parquet": "44ee8158ce8be2d0fbbc5acee03f24052ea4260d9fa8a534d7d3c2fbc6b88aa8"
+          "prices.parquet": "9c46a5f951fa7aac55b600f8d7962c496632cbdcfbee699a23ba9b680c73f579"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-12T08:45:08.356943+00:00",
+        "source_fetched_at": "2026-12-18T21:08:56.756705+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-06-30",
@@ -317,14 +197,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "7602e90dcced77f526def367f28b00acac4c03e905153f0122a4ed9031807612",
-          "quarterly_income_stmt.parquet": "d165ae1698bf48310abf3afba4c3ec9b36cdf18650d4b589b77c3eb8b1914849",
+          "quarterly_income_stmt.parquet": "d9961accd89808a100251108438f1f812603ad2d12e36f03b6b446a97cfe746b",
           "quarterly_cash_flow.parquet": "1a8818fea6d9fbecfe3e7990376d911bb500fe86a2a50ba9f88190b5f896ba17"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 73,
+    "statement_age_days": 79,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -359,8 +239,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "SEK",
-        "rate": 1.048699975013733,
-        "observed_at": "2026-12-12T08:45:07.810479+00:00",
+        "rate": 1.0543500185012817,
+        "observed_at": "2026-12-18T21:08:56.289794+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -581,7 +461,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-12T08:45:08.369271+00:00",
+      "evaluation_as_of": "2026-12-18T21:08:56.759976+00:00",
       "ticker": "PUBLI.OL",
       "currency": "SEK",
       "unit": "currency units",

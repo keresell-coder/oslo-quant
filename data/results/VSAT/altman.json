@@ -1,7 +1,7 @@
 {
   "ticker": "VSAT",
   "framework": "altman",
-  "computed_at": "2026-12-12T08:45:11.738617Z",
+  "computed_at": "2026-12-18T21:08:59.288993Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "2026": {
@@ -14,7 +14,7 @@
       "x2_retained_earnings_to_assets": -0.0236,
       "x3_ebit_to_assets": 0.0305,
       "x4_book_equity_to_liabilities": 0.444,
-      "x5_revenue_to_assets": 0.1322
+      "x5_revenue_to_assets": 0.3047
     },
     "2025": {
       "z_score": null,
@@ -26,7 +26,7 @@
       "x2_retained_earnings_to_assets": -0.0211,
       "x3_ebit_to_assets": -0.008,
       "x4_book_equity_to_liabilities": 0.4215,
-      "x5_revenue_to_assets": 0.1251
+      "x5_revenue_to_assets": 0.2926
     },
     "2024": {
       "z_score": null,
@@ -38,7 +38,7 @@
       "x2_retained_earnings_to_assets": 0.0153,
       "x3_ebit_to_assets": -0.0486,
       "x4_book_equity_to_liabilities": 0.4464,
-      "x5_revenue_to_assets": 0.1207
+      "x5_revenue_to_assets": 0.2623
     },
     "2023": {
       "z_score": null,
@@ -50,19 +50,19 @@
       "x2_retained_earnings_to_assets": 0.1705,
       "x3_ebit_to_assets": -0.0175,
       "x4_book_equity_to_liabilities": 0.9883,
-      "x5_revenue_to_assets": 0.1765
+      "x5_revenue_to_assets": 0.3307
     }
   },
   "financial_currency": "USD",
   "price_currency": "USD",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
-    "snapshot_id": "9f704c073c447da28be0",
+    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
+    "snapshot_id": "57c3e08c3ea745480565",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-12T08:45:11.168523+00:00",
+        "source_fetched_at": "2026-12-18T21:08:58.781325+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2022-03-31",
@@ -88,14 +88,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "b4c32eac1041971e29a4cef80c7fbaf3eab1191f853a23a3e8b4309d4fa25467",
-          "income_stmt.parquet": "d9706ea5096cbec7fe6a5f59d59ce77942de2e4a4f1a6f5c1b227f544a2ae95d",
+          "income_stmt.parquet": "992d3a0563293f93a13d9f6ec82d458fc806b7defa61bbb067f7a8171c94cd12",
           "cash_flow.parquet": "f815383603a3a6e78e243552207c43aaaf9f7ed4d9072688268e106372bac9aa",
-          "prices.parquet": "2341888085718067cf85d325e7746d62ddeb50cd7e2c6ea4b608bfbb877d6255"
+          "prices.parquet": "3e85fa755722d65b2cb9c33a429752c3141755814a978f8c11f46ecfce6c9903"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-12T08:45:11.712333+00:00",
+        "source_fetched_at": "2026-12-18T21:08:59.268361+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -125,15 +125,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "abb786b1c15b3f29864855bf5a8a0aa63b475957762d4533b12e8d4321dc14a7",
-          "quarterly_income_stmt.parquet": "8d1dc97b60ce083e4a35953c69b39ebc6e3f553c312840c2569f5ee4d659d413",
+          "quarterly_balance_sheet.parquet": "fc3eb213cc98707efe38bfa4495837aff53dec3e5c3a0598bfc6e27d98c023f4",
+          "quarterly_income_stmt.parquet": "e34f974782ced2c592128e9e51d515c2b89e2e76d153c95d784f17d0bd58f095",
           "quarterly_cash_flow.parquet": "63bcac6ce476fe8ec001bd9d0f457e9b6ac8aa20a12d575450279fc44f0aed19"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 73,
+    "statement_age_days": 79,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -169,7 +169,7 @@
         "from": "USD",
         "to": "USD",
         "rate": 1.0,
-        "observed_at": "2026-12-12T08:45:11.180035+00:00",
+        "observed_at": "2026-12-18T21:08:58.803270+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -194,7 +194,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-12T08:45:11.714288+00:00",
+      "evaluation_as_of": "2026-12-18T21:08:59.270294+00:00",
       "ticker": "VSAT",
       "currency": "USD",
       "unit": "currency units",

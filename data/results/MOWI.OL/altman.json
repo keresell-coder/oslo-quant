@@ -1,9 +1,21 @@
 {
   "ticker": "MOWI.OL",
   "framework": "altman",
-  "computed_at": "2026-12-12T08:44:52.226299Z",
+  "computed_at": "2026-12-18T21:08:42.789251Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
+    "LTM 2026-09": {
+      "z_score": null,
+      "original_reference_status": "withheld: original 1968 X4 needs dated market equity; book equity is not a substitute",
+      "zone": "Not assessable",
+      "z_score_prime": null,
+      "zone_prime": "Not assessable",
+      "x1_working_capital_to_assets": 0.2991,
+      "x2_retained_earnings_to_assets": null,
+      "x3_ebit_to_assets": 0.1062,
+      "x4_book_equity_to_liabilities": 0.7213,
+      "x5_revenue_to_assets": 0.607
+    },
     "2025": {
       "z_score": null,
       "original_reference_status": "withheld: original 1968 X4 needs dated market equity; book equity is not a substitute",
@@ -14,7 +26,7 @@
       "x2_retained_earnings_to_assets": 0.24,
       "x3_ebit_to_assets": 0.0941,
       "x4_book_equity_to_liabilities": 0.7718,
-      "x5_revenue_to_assets": 0.2854
+      "x5_revenue_to_assets": 0.5562
     },
     "2024": {
       "z_score": null,
@@ -26,7 +38,7 @@
       "x2_retained_earnings_to_assets": 0.2383,
       "x3_ebit_to_assets": 0.0906,
       "x4_book_equity_to_liabilities": 0.8439,
-      "x5_revenue_to_assets": 0.3272
+      "x5_revenue_to_assets": 0.6507
     },
     "2023": {
       "z_score": null,
@@ -38,7 +50,7 @@
       "x2_retained_earnings_to_assets": 0.2222,
       "x3_ebit_to_assets": 0.1228,
       "x4_book_equity_to_liabilities": 0.8013,
-      "x5_revenue_to_assets": 0.3327
+      "x5_revenue_to_assets": 0.6649
     },
     "2022": {
       "z_score": null,
@@ -50,19 +62,19 @@
       "x2_retained_earnings_to_assets": null,
       "x3_ebit_to_assets": 0.1399,
       "x4_book_equity_to_liabilities": 0.9124,
-      "x5_revenue_to_assets": 0.291
+      "x5_revenue_to_assets": 0.6516
     }
   },
   "financial_currency": "EUR",
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
-    "snapshot_id": "2106d11be7045c520e4f",
+    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
+    "snapshot_id": "e156150968a00316639f",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-12T08:44:51.410057+00:00",
+        "source_fetched_at": "2026-12-18T21:08:42.197823+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -88,14 +100,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "86ed8ec54845165aeed636f4bedbf346929717766eed0672f895f261261b88af",
-          "income_stmt.parquet": "bee899b8978d2a26dfebe66fb80b732b0a3b117c6113641dc30206ca4e29da6a",
+          "income_stmt.parquet": "948bc67d7462814dcec391ae3b46b62102c25bceab4236db10cea3e61c3feeb2",
           "cash_flow.parquet": "64c81b0ba56606135661d32e87cd24fbdb282a26a0182f25b3b19a9fc216b466",
-          "prices.parquet": "a3d76c5de062d9271d98bafc895fb5914b561b56e88672570b5be17fe2a61579"
+          "prices.parquet": "0b43f6963e01dd5fddf6389bc006e822565956bbdd47a7257dbe794961c9dccb"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-12T08:44:52.017374+00:00",
+        "source_fetched_at": "2026-12-18T21:08:42.659990+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -127,14 +139,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "103a0a681a57c471db1c83ee522c27deff8bd05331f60117a9ea4f4949929fe8",
-          "quarterly_income_stmt.parquet": "acff61c85240d994ae7d7d567daa180b87773f631e8752c319d23bf3916981dc",
+          "quarterly_income_stmt.parquet": "cb6a296c83a7723715fe2fea98ff0a437a8bd86f7c86764dcb676baf63c3ebc8",
           "quarterly_cash_flow.parquet": "4a80c2ff490fa8f76eb685a839001f32a023c616ac74d50af06c7c727cec43b9"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 73,
+    "statement_age_days": 79,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -169,8 +181,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "EUR",
-        "rate": 0.09337600320577621,
-        "observed_at": "2026-12-12T08:44:51.531338+00:00",
+        "rate": 0.09380999952554703,
+        "observed_at": "2026-12-18T21:08:42.303173+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -195,14 +207,14 @@
     "debt_inputs": {
       "status": "qualified-selected-debt",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-12T08:44:52.034688+00:00",
+      "evaluation_as_of": "2026-12-18T21:08:42.678155+00:00",
       "ticker": "MOWI.OL",
       "currency": "EUR",
       "unit": "currency units",
       "periods": {
         "2025": {
-          "current_maturities": 149900000.0,
           "noncurrent_long_term": 2790100000.0,
+          "current_maturities": 149900000.0,
           "source_records": [
             "MOWI.OL-2025-current_maturities",
             "MOWI.OL-2025-noncurrent_long_term"
@@ -252,8 +264,8 @@
           "available_on": "2026-03-25"
         },
         "2024": {
-          "current_maturities": 200000000.0,
           "noncurrent_long_term": 1957300000.0,
+          "current_maturities": 200000000.0,
           "source_records": [
             "MOWI.OL-2024-current_maturities",
             "MOWI.OL-2024-noncurrent_long_term"
@@ -468,6 +480,15 @@
           "Long Term Capital Lease Obligation": null,
           "Current Capital Lease Obligation": null,
           "Total Debt": null
+        },
+        "LTM 2026-09": {
+          "Long Term Debt": 3105800000.0,
+          "Current Debt": 0.0,
+          "Long Term Debt And Capital Lease Obligation": 3527200000.0,
+          "Current Debt And Capital Lease Obligation": 207600000.0,
+          "Long Term Capital Lease Obligation": 421400000.0,
+          "Current Capital Lease Obligation": 207600000.0,
+          "Total Debt": 3734800000.0
         }
       },
       "provider_annual_balance_period_ends": [
@@ -741,7 +762,7 @@
             "sha256": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380",
             "artifact_cache_used": true,
             "source_retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-            "hash_checked_at": "2026-12-12T08:44:52.033830+00:00"
+            "hash_checked_at": "2026-12-18T21:08:42.677293+00:00"
           }
         ],
         "issues": [

@@ -1,89 +1,89 @@
 {
   "ticker": "NORBT.OL",
   "framework": "dupont",
-  "computed_at": "2026-12-12T08:45:19.913660Z",
+  "computed_at": "2026-12-18T21:09:05.908957Z",
   "periods": {
+    "LTM 2026-09": {
+      "net_profit_margin": 0.1555,
+      "asset_turnover": 1.0508,
+      "equity_multiplier": 2.3673,
+      "roe_3factor": 0.3868,
+      "tax_burden": 0.7838,
+      "interest_burden": 0.918,
+      "ebit_margin": 0.2161,
+      "roe_5factor": 0.3868,
+      "net_income": 471400000.0,
+      "revenue": 3031500000.0,
+      "avg_total_assets": 2884950000.0,
+      "avg_equity": 1218650000.0
+    },
     "2025": {
-      "net_profit_margin": 0.3642,
-      "asset_turnover": 0.4618,
+      "net_profit_margin": 0.1616,
+      "asset_turnover": 1.0412,
       "equity_multiplier": 2.0292,
       "roe_3factor": 0.3413,
       "tax_burden": 0.7682,
       "interest_burden": 0.8863,
-      "ebit_margin": 0.535,
+      "ebit_margin": 0.2373,
       "roe_5factor": 0.3413,
       "net_income": 404300000.0,
-      "revenue": 1110000000.0,
+      "revenue": 2502500000.0,
       "avg_total_assets": 2403500000.0,
       "avg_equity": 1184450000.0
     },
     "2024": {
-      "net_profit_margin": 0.3453,
-      "asset_turnover": 0.3829,
+      "net_profit_margin": 0.1389,
+      "asset_turnover": 0.9517,
       "equity_multiplier": 1.8867,
       "roe_3factor": 0.2494,
       "tax_burden": 0.7644,
       "interest_burden": 0.8418,
-      "ebit_margin": 0.5366,
+      "ebit_margin": 0.2159,
       "roe_5factor": 0.2494,
       "net_income": 243300000.0,
-      "revenue": 704600000.0,
+      "revenue": 1751400000.0,
       "avg_total_assets": 1840300000.0,
       "avg_equity": 975400000.0
     },
     "2023": {
-      "net_profit_margin": 0.3014,
-      "asset_turnover": 0.4525,
+      "net_profit_margin": 0.122,
+      "asset_turnover": 1.118,
       "equity_multiplier": 1.951,
       "roe_3factor": 0.2661,
       "tax_burden": 0.7533,
       "interest_burden": 0.8923,
-      "ebit_margin": 0.4485,
+      "ebit_margin": 0.1815,
       "roe_5factor": 0.2661,
       "net_income": 185300000.0,
-      "revenue": 614700000.0,
+      "revenue": 1518900000.0,
       "avg_total_assets": 1358600000.0,
       "avg_equity": 696350000.0
     },
     "2022": {
-      "net_profit_margin": 0.1942,
-      "asset_turnover": 0.4501,
+      "net_profit_margin": 0.0914,
+      "asset_turnover": 0.9563,
       "equity_multiplier": 2.037,
       "roe_3factor": 0.178,
       "tax_burden": 0.8833,
       "interest_burden": 0.8818,
-      "ebit_margin": 0.2493,
+      "ebit_margin": 0.1173,
       "roe_5factor": 0.178,
       "net_income": 106700000.0,
-      "revenue": 549500000.0,
+      "revenue": 1167500000.0,
       "avg_total_assets": 1220800000.0,
       "avg_equity": 599300000.0
-    },
-    "2021": {
-      "net_profit_margin": null,
-      "asset_turnover": null,
-      "equity_multiplier": null,
-      "roe_3factor": null,
-      "tax_burden": null,
-      "interest_burden": null,
-      "ebit_margin": null,
-      "roe_5factor": null,
-      "net_income": null,
-      "revenue": null,
-      "avg_total_assets": null,
-      "avg_equity": null
     }
   },
   "financial_currency": "NOK",
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
-    "snapshot_id": "11365dbf48ca7b5f455c",
+    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
+    "snapshot_id": "b2973df6ba2ba53c52fe",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-12T08:45:19.552803+00:00",
+        "source_fetched_at": "2026-12-18T21:09:05.439010+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -109,14 +109,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "562d804379da2bb15b79cc751934dc2b21ca605c0885a3c38e15a4924710ca16",
-          "income_stmt.parquet": "b75ad4160b91b82f644ae0561d8ab888b39e5564f44a0ad0a1eae2ff633833c8",
+          "income_stmt.parquet": "c22cfe85fd2eb85147eb4994a2da6fe02848ffb36b93043fbec88b589a58fb0c",
           "cash_flow.parquet": "d3220169c888e9907d97239310abecc97721d4b485371b39749721f4401dbcb8",
-          "prices.parquet": "e286ec33838dfca6378110e823a4ead0cdde0c8f29b23f1e5beacf1303b0da8a"
+          "prices.parquet": "cbe8fb1286c47c8db47dab6ab5ac24ab1ccca2d42abee7634a576b91ce27862f"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-12T08:45:19.906751+00:00",
+        "source_fetched_at": "2026-12-18T21:09:05.901304+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -148,14 +148,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "aeb4b6c37d6087867b21a50feb52da39e93eb0e753e6d5b512c887289aeaa193",
-          "quarterly_income_stmt.parquet": "7d3ffcb805c795916e4e40f51b8434a91f46c7827763ef30641bfe9f5000f682",
+          "quarterly_income_stmt.parquet": "5c50cbc60c487db6708123883e5f9ef6a6f4c3cffa363d5bb868546ba4f878b3",
           "quarterly_cash_flow.parquet": "976b702b1f41ac813ab769044e1e86506ab011a97f22ac8e795262930e778cab"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 73,
+    "statement_age_days": 79,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -191,7 +191,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-12-12T08:45:19.564035+00:00",
+        "observed_at": "2026-12-18T21:09:05.460862+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -216,7 +216,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-12T08:45:19.909639+00:00",
+      "evaluation_as_of": "2026-12-18T21:09:05.905343+00:00",
       "ticker": "NORBT.OL",
       "currency": "NOK",
       "unit": "currency units",

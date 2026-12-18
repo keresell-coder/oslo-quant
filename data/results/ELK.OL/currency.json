@@ -16,7 +16,7 @@
     "from": "NOK",
     "to": "NOK",
     "rate": 1.0,
-    "observed_at": "2026-12-12T08:45:15.007096+00:00",
+    "observed_at": "2026-12-18T21:09:02.251368+00:00",
     "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
   }
 }

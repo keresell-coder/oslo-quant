@@ -15,8 +15,8 @@
   "price_conversion": {
     "from": "NOK",
     "to": "USD",
-    "rate": 0.10055708885192871,
-    "observed_at": "2026-12-12T08:45:02.490653+00:00",
+    "rate": 0.10018263757228851,
+    "observed_at": "2026-12-18T21:08:52.093097+00:00",
     "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
   }
 }

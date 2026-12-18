@@ -1,9 +1,26 @@
 {
   "ticker": "BORR.OL",
   "framework": "ohlson",
-  "computed_at": "2026-12-12T08:45:01.734497Z",
+  "computed_at": "2026-12-18T21:08:51.625329Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
+    "LTM 2026-09": {
+      "o_score": 0.4526,
+      "bankruptcy_probability": null,
+      "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
+      "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
+      "interpretation": "Experimental adapted index; no probability or risk band",
+      "inputs": {
+        "tl_ta": 0.7503,
+        "wc_ta": 0.0745,
+        "cl_ca": 0.5438,
+        "oeneg": 0,
+        "ni_ta": -0.0836,
+        "cfo_tl": 0.0333,
+        "intwo": 0,
+        "chin": -1.0
+      }
+    },
     "2025": {
       "o_score": -0.8584,
       "bankruptcy_probability": null,
@@ -77,12 +94,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
-    "snapshot_id": "c7888eb35dc6d658cf00",
+    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
+    "snapshot_id": "0beb59e054699e8d50e9",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-12T08:45:01.133895+00:00",
+        "source_fetched_at": "2026-12-18T21:08:51.270106+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -108,14 +125,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "4e8466f4ee9f4576ace2d4299419baafa94887871cd0b026036c13f8d6f1f4af",
-          "income_stmt.parquet": "5995edb6ee21458199e0bf82495102aa3a6db4ccc6e813142595dda1c32f4ed6",
+          "income_stmt.parquet": "41d50b87f5a1a8deb81a274b1d8e716fbbacf9264483aa0864eab1a6287f8e64",
           "cash_flow.parquet": "0682e496f023f85a5e7ffc697bfc643885cc61aa965b0acd0d532cc3888aeda3",
-          "prices.parquet": "01611ee713a67f53d98b6fde2f5abcebb6a508884d8f6b1987232ab77f31475b"
+          "prices.parquet": "c7e1c60a81c1862ebf0bb6beca07bf96a30f9495e31a5c2c892fa9113c4fe0a8"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-12T08:45:01.712198+00:00",
+        "source_fetched_at": "2026-12-18T21:08:51.602178+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -146,14 +163,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "ac6939d6c9bea8c5214cde6a579d965869990f2afbb291ad38960999937b3bc7",
-          "quarterly_income_stmt.parquet": "a8fb974f218e62e634a9c061e7ae25cb367b73e1b3828219e45f951b8efe3e78",
+          "quarterly_income_stmt.parquet": "b51e2e7f0315d81ce9147b446afa923a74de20c1e0c8855802d04e11432beaf7",
           "quarterly_cash_flow.parquet": "ff2124ff3f18baaddcaed575803043f2e6a9f028168d01b3de75a5e1c9cc3bd1"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 73,
+    "statement_age_days": 79,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -188,8 +205,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "USD",
-        "rate": 0.10055708885192871,
-        "observed_at": "2026-12-12T08:45:01.190799+00:00",
+        "rate": 0.10018263757228851,
+        "observed_at": "2026-12-18T21:08:51.292785+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -214,7 +231,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-12T08:45:01.714918+00:00",
+      "evaluation_as_of": "2026-12-18T21:08:51.606194+00:00",
       "ticker": "BORR.OL",
       "currency": "USD",
       "unit": "currency units",

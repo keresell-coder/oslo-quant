@@ -1,5 +1,5 @@
 {
   "built": false,
   "label": null,
-  "detail": "LTM window dates are contiguous but Total Revenue is empty in at least one quarter \u2014 refusing a partial sum"
+  "detail": "cash-flow statement missing periods for the LTM window ['2026-09-30', '2026-06-30', '2026-03-31', '2025-12-31']"
 }

@@ -1,11 +1,28 @@
 {
   "ticker": "ORK.OL",
   "framework": "ohlson",
-  "computed_at": "2026-12-12T08:44:54.942373Z",
+  "computed_at": "2026-12-18T21:08:45.711586Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
+    "LTM 2026-09": {
+      "o_score": -2.4012,
+      "bankruptcy_probability": null,
+      "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
+      "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
+      "interpretation": "Experimental adapted index; no probability or risk band",
+      "inputs": {
+        "tl_ta": 0.4972,
+        "wc_ta": 0.0068,
+        "cl_ca": 0.9747,
+        "oeneg": 0,
+        "ni_ta": 0.0792,
+        "cfo_tl": 0.21,
+        "intwo": 0,
+        "chin": -0.2433
+      }
+    },
     "2025": {
-      "o_score": -3.5259,
+      "o_score": -3.5243,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -22,7 +39,7 @@
       }
     },
     "2024": {
-      "o_score": -3.1456,
+      "o_score": -3.1441,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -39,7 +56,7 @@
       }
     },
     "2023": {
-      "o_score": -2.7371,
+      "o_score": -2.7356,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -77,12 +94,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "059dbc142e374f7cb037616be2c7e7d8",
-    "snapshot_id": "f95011d85a48e6ee6e18",
+    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
+    "snapshot_id": "72b91314ec1384291d2c",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-12T08:44:54.384546+00:00",
+        "source_fetched_at": "2026-12-18T21:08:44.889370+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -107,14 +124,14 @@
         },
         "cache_hashes": {
           "balance_sheet.parquet": "9d1e582aa38cdc05bbff6025cf70e7152b4965118aabcebeb905a6ce149309fd",
-          "income_stmt.parquet": "b02abe1256aedd611fb73c83f57a2e52482b93d601e6675c4dc8f67bf056ac0b",
+          "income_stmt.parquet": "ba2d4c6bf15148b5ccd6d6edb0aa58b2d07cafe034d0bd59e3c96cf8600097af",
           "cash_flow.parquet": "fe84a7e93a9a6cd1ac79c075117750f325d1f6471f3489c84ebbc9c6ce9d0bd1",
-          "prices.parquet": "87a89fe8a87a0c7184107f8bfc4db42e04a36a712a9f7a6ee419a4e2bfd0d880"
+          "prices.parquet": "ebe50f8c720f87a8c9b7af05b898c67dd808d7bcdb0a1d6f5b7599ec3673ba85"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-12T08:44:54.921440+00:00",
+        "source_fetched_at": "2026-12-18T21:08:45.470873+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -145,14 +162,14 @@
         },
         "cache_hashes": {
           "quarterly_balance_sheet.parquet": "86e29919332c1987d19cc4d881e5f3fb6d9a9a87d13437d8b096574b3f0112d1",
-          "quarterly_income_stmt.parquet": "25b3ad30832313d0a449f9867d155709796eb5aef771997aa41e76518b2f2a52",
+          "quarterly_income_stmt.parquet": "638913bd0a3f28271d9a36b8a5ceb4c5a08470c43e0e719e5087c790975e0dbf",
           "quarterly_cash_flow.parquet": "1a099e11bdb98ecb89122fe4f500fb23795d86159c72657c67145da027ec2ad1"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 73,
+    "statement_age_days": 79,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -188,7 +205,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-12-12T08:44:54.395507+00:00",
+        "observed_at": "2026-12-18T21:08:44.920095+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -213,7 +230,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-12T08:44:54.924072+00:00",
+      "evaluation_as_of": "2026-12-18T21:08:45.683715+00:00",
       "ticker": "ORK.OL",
       "currency": "NOK",
       "unit": "currency units",

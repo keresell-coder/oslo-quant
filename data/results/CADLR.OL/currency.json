@@ -15,8 +15,8 @@
   "price_conversion": {
     "from": "NOK",
     "to": "EUR",
-    "rate": 0.09337600320577621,
-    "observed_at": "2026-12-12T08:45:05.023677+00:00",
+    "rate": 0.09380999952554703,
+    "observed_at": "2026-12-18T21:08:53.998303+00:00",
     "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
   }
 }
