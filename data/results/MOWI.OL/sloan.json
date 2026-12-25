@@ -1,7 +1,7 @@
 {
   "ticker": "MOWI.OL",
   "framework": "sloan",
-  "computed_at": "2026-12-18T21:08:42.781580+00:00",
+  "computed_at": "2026-12-25T21:57:18.523597+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -205,12 +205,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "e156150968a00316639f",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "271f2eca2a4ab21dab29",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:08:42.197823+00:00",
+        "source_fetched_at": "2026-12-25T21:57:17.846703+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -235,15 +235,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "86ed8ec54845165aeed636f4bedbf346929717766eed0672f895f261261b88af",
-          "income_stmt.parquet": "948bc67d7462814dcec391ae3b46b62102c25bceab4236db10cea3e61c3feeb2",
-          "cash_flow.parquet": "64c81b0ba56606135661d32e87cd24fbdb282a26a0182f25b3b19a9fc216b466",
-          "prices.parquet": "0b43f6963e01dd5fddf6389bc006e822565956bbdd47a7257dbe794961c9dccb"
+          "balance_sheet.parquet": "cebe5cf5acd38baa5d9fe773475be19e560429092b274792eaff234ab81a2a67",
+          "income_stmt.parquet": "555dff9b2b939a5e6e98475d4f5443077f9a50245169cd8709c547d303a3a4f4",
+          "cash_flow.parquet": "f5eb96ea640ceff83cffcc0337920a2d60d49a090554e5c42de762c812a91f0a",
+          "prices.parquet": "fc25ac6cd1826a43284e0af5b7324770ade5bed13af7339ad3bf0e4ceb6f95d1"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:08:42.659990+00:00",
+        "source_fetched_at": "2026-12-25T21:57:18.381042+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -274,15 +274,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "103a0a681a57c471db1c83ee522c27deff8bd05331f60117a9ea4f4949929fe8",
-          "quarterly_income_stmt.parquet": "cb6a296c83a7723715fe2fea98ff0a437a8bd86f7c86764dcb676baf63c3ebc8",
-          "quarterly_cash_flow.parquet": "4a80c2ff490fa8f76eb685a839001f32a023c616ac74d50af06c7c727cec43b9"
+          "quarterly_balance_sheet.parquet": "df2d803c296263234e948addbc99e1c93d40cdc0edfde358ad8b347aa84adca8",
+          "quarterly_income_stmt.parquet": "8ae47bd7dfc512c642a5be55704fce655d90db52b5107a36a4915a0db4f686be",
+          "quarterly_cash_flow.parquet": "eb542b77f6c6433b426d54499d6aa8d83f1c03b8330407709f9d7c5f4eae8c4e"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -317,8 +317,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "EUR",
-        "rate": 0.09380999952554703,
-        "observed_at": "2026-12-18T21:08:42.303173+00:00",
+        "rate": 0.09391999989748001,
+        "observed_at": "2026-12-25T21:57:18.046119+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -343,7 +343,7 @@
     "debt_inputs": {
       "status": "qualified-selected-debt",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:08:42.678155+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:18.398996+00:00",
       "ticker": "MOWI.OL",
       "currency": "EUR",
       "unit": "currency units",
@@ -898,7 +898,7 @@
             "sha256": "44c6bfb26801443e435e61446c022590ccaa86b1aa9517f3da86b78071757380",
             "artifact_cache_used": true,
             "source_retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-            "hash_checked_at": "2026-12-18T21:08:42.677293+00:00"
+            "hash_checked_at": "2026-12-25T21:57:18.398555+00:00"
           }
         ],
         "issues": [

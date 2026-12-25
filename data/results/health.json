@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "snapshot_id": "a2b2c662f3a0467caf3affe0b1e01077",
-  "generated_at": "2026-12-18T21:09:07.253417+00:00",
+  "snapshot_id": "88e193df36c844f992e0682eb4c20704",
+  "generated_at": "2026-12-25T21:57:47.605610+00:00",
   "status": "degraded",
-  "source_fetched_at": "2026-12-18T21:08:42.197823+00:00",
+  "source_fetched_at": "2026-12-25T21:57:17.846703+00:00",
   "market_data_as_of": null,
   "expected_session": null,
   "data_kind": "financial-statements",
@@ -90,8 +90,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "EUR",
-          "rate": 0.09380999952554703,
-          "observed_at": "2026-12-18T21:08:42.303173+00:00",
+          "rate": 0.09391999989748001,
+          "observed_at": "2026-12-25T21:57:18.046119+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -111,9 +111,9 @@
       "ticker": "MOWI.OL",
       "status": "current",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:42.197823+00:00",
+      "source_fetched_at": "2026-12-25T21:57:17.846703+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -192,7 +192,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:08:43.548499+00:00",
+          "observed_at": "2026-12-25T21:57:19.513101+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -212,9 +212,9 @@
       "ticker": "SALM.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:43.525834+00:00",
+      "source_fetched_at": "2026-12-25T21:57:19.501683+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -293,7 +293,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:08:44.920095+00:00",
+          "observed_at": "2026-12-25T21:57:21.170447+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -313,9 +313,9 @@
       "ticker": "ORK.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:44.889370+00:00",
+      "source_fetched_at": "2026-12-25T21:57:21.159520+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -393,8 +393,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.10018263757228851,
-          "observed_at": "2026-12-18T21:08:46.796478+00:00",
+          "rate": 0.10057124495506287,
+          "observed_at": "2026-12-25T21:57:22.433979+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -414,9 +414,9 @@
       "ticker": "FRO.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:46.736433+00:00",
+      "source_fetched_at": "2026-12-25T21:57:22.422967+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -495,7 +495,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:08:48.195385+00:00",
+          "observed_at": "2026-12-25T21:57:23.680165+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -515,9 +515,9 @@
       "ticker": "KOG.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:48.144674+00:00",
+      "source_fetched_at": "2026-12-25T21:57:23.668959+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -596,7 +596,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:08:49.493873+00:00",
+          "observed_at": "2026-12-25T21:57:24.935776+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -616,9 +616,9 @@
       "ticker": "VEND.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:49.472175+00:00",
+      "source_fetched_at": "2026-12-25T21:57:24.924488+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -696,8 +696,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.10018263757228851,
-          "observed_at": "2026-12-18T21:08:50.382139+00:00",
+          "rate": 0.10057124495506287,
+          "observed_at": "2026-12-25T21:57:26.385784+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -717,9 +717,9 @@
       "ticker": "DOFG.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:50.359115+00:00",
+      "source_fetched_at": "2026-12-25T21:57:26.370667+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -797,8 +797,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.10018263757228851,
-          "observed_at": "2026-12-18T21:08:51.292785+00:00",
+          "rate": 0.10057124495506287,
+          "observed_at": "2026-12-25T21:57:27.539355+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -818,9 +818,9 @@
       "ticker": "BORR.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:51.270106+00:00",
+      "source_fetched_at": "2026-12-25T21:57:27.526915+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -898,8 +898,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.10018263757228851,
-          "observed_at": "2026-12-18T21:08:52.093097+00:00",
+          "rate": 0.10057124495506287,
+          "observed_at": "2026-12-25T21:57:29.060641+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -919,9 +919,9 @@
       "ticker": "COSH.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:52.070282+00:00",
+      "source_fetched_at": "2026-12-25T21:57:29.030516+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -999,8 +999,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.10018263757228851,
-          "observed_at": "2026-12-18T21:08:53.053036+00:00",
+          "rate": 0.10057124495506287,
+          "observed_at": "2026-12-25T21:57:30.302073+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1020,9 +1020,9 @@
       "ticker": "ODL.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:53.029705+00:00",
+      "source_fetched_at": "2026-12-25T21:57:30.290863+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1100,8 +1100,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "EUR",
-          "rate": 0.09380999952554703,
-          "observed_at": "2026-12-18T21:08:53.998303+00:00",
+          "rate": 0.09391999989748001,
+          "observed_at": "2026-12-25T21:57:31.676156+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1121,9 +1121,9 @@
       "ticker": "CADLR.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:53.974815+00:00",
+      "source_fetched_at": "2026-12-25T21:57:31.661304+00:00",
       "latest_statement_period_end": "2026-06-30",
-      "statement_age_days": 171,
+      "statement_age_days": 178,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1201,8 +1201,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.10018263757228851,
-          "observed_at": "2026-12-18T21:08:55.156592+00:00",
+          "rate": 0.10057124495506287,
+          "observed_at": "2026-12-25T21:57:32.964793+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1222,9 +1222,9 @@
       "ticker": "HAFNI.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:55.103558+00:00",
+      "source_fetched_at": "2026-12-25T21:57:32.936551+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1302,8 +1302,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "SEK",
-          "rate": 1.0543500185012817,
-          "observed_at": "2026-12-18T21:08:56.289794+00:00",
+          "rate": 1.0542000532150269,
+          "observed_at": "2026-12-25T21:57:34.367957+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1323,9 +1323,9 @@
       "ticker": "PUBLI.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:56.095295+00:00",
+      "source_fetched_at": "2026-12-25T21:57:34.249405+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1404,7 +1404,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:08:57.679255+00:00",
+          "observed_at": "2026-12-25T21:57:35.711296+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1424,9 +1424,9 @@
       "ticker": "SCATC.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:57.657411+00:00",
+      "source_fetched_at": "2026-12-25T21:57:35.700935+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1505,7 +1505,7 @@
           "from": "USD",
           "to": "USD",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:08:58.803270+00:00",
+          "observed_at": "2026-12-25T21:57:37.238180+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -1525,9 +1525,9 @@
       "ticker": "VSAT",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:58.781325+00:00",
+      "source_fetched_at": "2026-12-25T21:57:37.175686+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -1647,8 +1647,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.10018263757228851,
-          "observed_at": "2026-12-18T21:09:00.003266+00:00",
+          "rate": 0.10057124495506287,
+          "observed_at": "2026-12-25T21:57:38.656029+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2188,9 +2188,9 @@
       "ticker": "NOD.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:08:59.979659+00:00",
+      "source_fetched_at": "2026-12-25T21:57:38.632867+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2268,8 +2268,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "USD",
-          "rate": 0.10018263757228851,
-          "observed_at": "2026-12-18T21:09:01.152318+00:00",
+          "rate": 0.10057124495506287,
+          "observed_at": "2026-12-25T21:57:40.165132+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2289,9 +2289,9 @@
       "ticker": "CMBTO.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:09:01.098874+00:00",
+      "source_fetched_at": "2026-12-25T21:57:40.108788+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2370,7 +2370,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:09:02.251368+00:00",
+          "observed_at": "2026-12-25T21:57:41.471335+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2390,9 +2390,9 @@
       "ticker": "ELK.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:09:02.230384+00:00",
+      "source_fetched_at": "2026-12-25T21:57:41.402289+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2471,7 +2471,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:09:03.285747+00:00",
+          "observed_at": "2026-12-25T21:57:42.887025+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2491,9 +2491,9 @@
       "ticker": "BRG.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:09:03.263876+00:00",
+      "source_fetched_at": "2026-12-25T21:57:42.877003+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2571,8 +2571,8 @@
         "price_conversion": {
           "from": "NOK",
           "to": "EUR",
-          "rate": 0.09380999952554703,
-          "observed_at": "2026-12-18T21:09:04.317264+00:00",
+          "rate": 0.09391999989748001,
+          "observed_at": "2026-12-25T21:57:44.195403+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2592,9 +2592,9 @@
       "ticker": "KIT.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:09:04.294569+00:00",
+      "source_fetched_at": "2026-12-25T21:57:44.184152+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2673,7 +2673,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:09:05.460862+00:00",
+          "observed_at": "2026-12-25T21:57:45.575598+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2693,9 +2693,9 @@
       "ticker": "NORBT.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:09:05.439010+00:00",
+      "source_fetched_at": "2026-12-25T21:57:45.564716+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {
@@ -2774,7 +2774,7 @@
           "from": "NOK",
           "to": "NOK",
           "rate": 1.0,
-          "observed_at": "2026-12-18T21:09:06.721226+00:00",
+          "observed_at": "2026-12-25T21:57:46.919802+00:00",
           "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
         }
       },
@@ -2794,9 +2794,9 @@
       "ticker": "TEL.OL",
       "status": "degraded",
       "withheld_reasons": [],
-      "source_fetched_at": "2026-12-18T21:09:06.700240+00:00",
+      "source_fetched_at": "2026-12-25T21:57:46.908706+00:00",
       "latest_statement_period_end": "2026-09-30",
-      "statement_age_days": 79,
+      "statement_age_days": 86,
       "statement_status": "available",
       "missing_statement_tables": [],
       "primary_ledger": {

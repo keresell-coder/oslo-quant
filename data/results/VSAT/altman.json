@@ -1,7 +1,7 @@
 {
   "ticker": "VSAT",
   "framework": "altman",
-  "computed_at": "2026-12-18T21:08:59.288993Z",
+  "computed_at": "2026-12-25T21:57:37.851927Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "2026": {
@@ -57,12 +57,12 @@
   "price_currency": "USD",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "57c3e08c3ea745480565",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "07caf80ed082dc3cdde8",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:08:58.781325+00:00",
+        "source_fetched_at": "2026-12-25T21:57:37.175686+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2022-03-31",
@@ -87,15 +87,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "b4c32eac1041971e29a4cef80c7fbaf3eab1191f853a23a3e8b4309d4fa25467",
-          "income_stmt.parquet": "992d3a0563293f93a13d9f6ec82d458fc806b7defa61bbb067f7a8171c94cd12",
-          "cash_flow.parquet": "f815383603a3a6e78e243552207c43aaaf9f7ed4d9072688268e106372bac9aa",
-          "prices.parquet": "3e85fa755722d65b2cb9c33a429752c3141755814a978f8c11f46ecfce6c9903"
+          "balance_sheet.parquet": "9618cf877bb52d27d9fecca1a15146149d4e3b502d5bfc44860e36ab6fa66c2f",
+          "income_stmt.parquet": "bb5ec2d8a80a83f515dfbecc53a422d8a8c0507659039fff3777c1ff6d428981",
+          "cash_flow.parquet": "ba4da9c319ae9865eb175de9fb35f9b5e9716e0578caeaf9dea83d50c4060c69",
+          "prices.parquet": "15ab727531a9545cb7a5ecd8f263cfe91f11cdf9ec83d1c6c34c558747c74c1e"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:08:59.268361+00:00",
+        "source_fetched_at": "2026-12-25T21:57:37.832432+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -125,15 +125,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "fc3eb213cc98707efe38bfa4495837aff53dec3e5c3a0598bfc6e27d98c023f4",
-          "quarterly_income_stmt.parquet": "e34f974782ced2c592128e9e51d515c2b89e2e76d153c95d784f17d0bd58f095",
-          "quarterly_cash_flow.parquet": "63bcac6ce476fe8ec001bd9d0f457e9b6ac8aa20a12d575450279fc44f0aed19"
+          "quarterly_balance_sheet.parquet": "c2746ad8a469c819931238be0a01da61e9046a1d1956f4e6ec62c2d47bb16fd8",
+          "quarterly_income_stmt.parquet": "14968a4ee8121595a1ecb79de380769ad742f3c03b0fc24409170a82bd60c593",
+          "quarterly_cash_flow.parquet": "aba6d2c0e32fddd1cd3fd32d12457dddb72a361e0f2f4d447e3ed03b248fc273"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -169,7 +169,7 @@
         "from": "USD",
         "to": "USD",
         "rate": 1.0,
-        "observed_at": "2026-12-18T21:08:58.803270+00:00",
+        "observed_at": "2026-12-25T21:57:37.238180+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -194,7 +194,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:08:59.270294+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:37.834270+00:00",
       "ticker": "VSAT",
       "currency": "USD",
       "unit": "currency units",

@@ -1,7 +1,7 @@
 {
   "ticker": "KIT.OL",
   "framework": "dupont",
-  "computed_at": "2026-12-18T21:09:04.701202Z",
+  "computed_at": "2026-12-25T21:57:44.648811Z",
   "periods": {
     "LTM 2026-09": {
       "net_profit_margin": 0.0711,
@@ -78,12 +78,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "88b97ff46b7ff40a5342",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "b125ef5073778d2039a4",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:09:04.294569+00:00",
+        "source_fetched_at": "2026-12-25T21:57:44.184152+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -108,15 +108,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "447814861cee0ab001e97dd20a5d2ae2da09a668270aede84e31bef689d845e6",
-          "income_stmt.parquet": "45910a9d9ef31ea7806f6d2753209d0bcd08722ea1bc787416727114c07f5519",
-          "cash_flow.parquet": "c78f629494f9630fb46b5ffcfe9b68f0b0cb14f037a70fc1e2de9b6a3f10e43a",
-          "prices.parquet": "50601290137c78711f1caa2939befd8cac18ec7fa5d84dd69c7b8c535c7bf445"
+          "balance_sheet.parquet": "a2cffacf2ea8111e48734797cebe2d4aee62c1d507de0fab66b644a2cf995a96",
+          "income_stmt.parquet": "e856107856fb09b7bd6c7a771c74dfee27fb6d641927cc7cf6aeaab132c25fde",
+          "cash_flow.parquet": "d8daf6716b511af1fe9537fd89566b0eb019ec501276f74a060d0c59008296d2",
+          "prices.parquet": "fe358064b772fdcfebe16c4edd675ff0001de2745179811e87b6be8ce6bf85c2"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:09:04.694326+00:00",
+        "source_fetched_at": "2026-12-25T21:57:44.642157+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -145,15 +145,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "ee6c5fba36ff0bd4b9506355da09fc93ff4a9fa9d843154cae4dc7ea8072d730",
-          "quarterly_income_stmt.parquet": "7db2e45dbc902d6c52df70c35ecd686d3ec52a7535a1e2f1182edb7d5e5b5103",
-          "quarterly_cash_flow.parquet": "e6903bcd1c2aff8cbc298ea1cbcbc1cae8cab4c75638c2fd0caa7d9e0451d6f1"
+          "quarterly_balance_sheet.parquet": "1c9a61224ff07a4fd62ea623dda68f4b279e0ab457497ef3cfc3be92853e67f0",
+          "quarterly_income_stmt.parquet": "e9b88d64541d0308b199886206da0f3edd2fcb5e76405315c635a6599c2651fa",
+          "quarterly_cash_flow.parquet": "7911d894da12b3bd5b4c94c839a9b3b3a52f49a5c1eb9ac2acaf6af23ecd9d1e"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -188,8 +188,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "EUR",
-        "rate": 0.09380999952554703,
-        "observed_at": "2026-12-18T21:09:04.317264+00:00",
+        "rate": 0.09391999989748001,
+        "observed_at": "2026-12-25T21:57:44.195403+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -214,7 +214,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:09:04.698003+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:44.645683+00:00",
       "ticker": "KIT.OL",
       "currency": "EUR",
       "unit": "currency units",

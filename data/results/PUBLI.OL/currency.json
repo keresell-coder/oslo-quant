@@ -15,8 +15,8 @@
   "price_conversion": {
     "from": "NOK",
     "to": "SEK",
-    "rate": 1.0543500185012817,
-    "observed_at": "2026-12-18T21:08:56.289794+00:00",
+    "rate": 1.0542000532150269,
+    "observed_at": "2026-12-25T21:57:34.367957+00:00",
     "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
   }
 }

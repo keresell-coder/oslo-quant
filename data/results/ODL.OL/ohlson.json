@@ -1,7 +1,7 @@
 {
   "ticker": "ODL.OL",
   "framework": "ohlson",
-  "computed_at": "2026-12-18T21:08:53.422282Z",
+  "computed_at": "2026-12-25T21:57:30.862783Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -94,12 +94,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "42bebeb5a3326cedc023",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "01882a46753889d6f399",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:08:53.029705+00:00",
+        "source_fetched_at": "2026-12-25T21:57:30.290863+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -124,15 +124,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "cc3c147e1fc8aab30238b087ca7e9b652ef2982b07ec368c6dabdca3165d03da",
-          "income_stmt.parquet": "dd5404705e42485259c6facd7f64aa7e839725913f5a76da5ab6fb5b0f479594",
-          "cash_flow.parquet": "884fbe87fb4df8b2c7ae10f7e6cc5dee99cd36b63e588266df0d155c0585bb3a",
-          "prices.parquet": "c4d5117f4ca84d65608ccb417178b0e4dabcec5e4287d03486ca74866c3dc865"
+          "balance_sheet.parquet": "7690df76b1f80de59255bdcc8581509029d6d5a30ecdf0733077e030256f8913",
+          "income_stmt.parquet": "03af87035e5d9fa1cb8e2a2e83bdba973d892d55f8301f054dc76fc9a03746ae",
+          "cash_flow.parquet": "52b817fab5be6b2c81caeba232e9bb675691d63b809911b85f5f3b6f4c610470",
+          "prices.parquet": "0483da392eff9b1bcac15753ba1f812a6fff720f0354c7a947087fcb6ca7e182"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:08:53.399186+00:00",
+        "source_fetched_at": "2026-12-25T21:57:30.841070+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -162,15 +162,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "c73242255ed377c2fc74ea4c7700f2c7e93ad0b0335adb5493c337500c7bbf5f",
-          "quarterly_income_stmt.parquet": "19bb752d98da6913b444bfac7767c8dab621115fa5e58d79f6cdbf07b03adeed",
-          "quarterly_cash_flow.parquet": "0e17c0cf497107c265aef0c6068696886bf4743bffaf4b376b6b4df8b52374ed"
+          "quarterly_balance_sheet.parquet": "a7008278174f98fd4f094511a26cc8015885762e366cded93b8a860531253101",
+          "quarterly_income_stmt.parquet": "9528f4b59c85c30450836856717cba7a643627bdafe2c2026852fd5ab52ad088",
+          "quarterly_cash_flow.parquet": "bed9e03a28dde38204f5081f720ce548e2ff33337035713b5b143978ed93606f"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -205,8 +205,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "USD",
-        "rate": 0.10018263757228851,
-        "observed_at": "2026-12-18T21:08:53.053036+00:00",
+        "rate": 0.10057124495506287,
+        "observed_at": "2026-12-25T21:57:30.302073+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -231,7 +231,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:08:53.403305+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:30.844733+00:00",
       "ticker": "ODL.OL",
       "currency": "USD",
       "unit": "currency units",

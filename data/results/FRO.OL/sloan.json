@@ -1,7 +1,7 @@
 {
   "ticker": "FRO.OL",
   "framework": "sloan",
-  "computed_at": "2026-12-18T21:08:47.341335+00:00",
+  "computed_at": "2026-12-25T21:57:22.821085+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -205,12 +205,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "0cd581bca60acdc6277b",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "e2480c49430feb81e64b",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:08:46.736433+00:00",
+        "source_fetched_at": "2026-12-25T21:57:22.422967+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -235,15 +235,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "d17ae76cf44b8116027c4550f6e4bd92aa82d14c8a73075d11551fd134ed312a",
-          "income_stmt.parquet": "e6b6566184bec6dd446484bf2263ded6f39d2045baa1b499aa312b5ab546cde7",
-          "cash_flow.parquet": "e2cdfc01863011e45db6f3c95be8a6b512d82f7f324943b840340177fab15e9d",
-          "prices.parquet": "a405f60b88c9dbf1f054624997a7351d65ce58151dfba5767a403041ee5ab585"
+          "balance_sheet.parquet": "42283ba3d7573b9c30eeff328dfdb0bd874a9053b87c41341874824776382750",
+          "income_stmt.parquet": "8b5c6de7aaada6fe4c661629bc784819e538f4fa149b6db57bdb9f54d49c6b20",
+          "cash_flow.parquet": "e84f199ffaed15e0ac9c414e82c4bb26ce7c32cae0e3793cd80a1f99ce3f9336",
+          "prices.parquet": "c88c79fd77f7fb6876a446719d137853bb95fad410c12da9b4e7b169edc1cce7"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:08:47.322166+00:00",
+        "source_fetched_at": "2026-12-25T21:57:22.802929+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -271,15 +271,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "6efc18056469965f48178324a2ca9ec4f64fcc23da11de38cc4a80d415bbf54d",
-          "quarterly_income_stmt.parquet": "83053bf30e8902032c0d2079d12fcdbc71834a556a3b0154c82e313dd78163e9",
-          "quarterly_cash_flow.parquet": "18bb80421187a269805cd8defe7e916d1cb50e0b9ca4b2d7afcab715502a22ba"
+          "quarterly_balance_sheet.parquet": "1201e4216ec758d5e87cc9534d7c97c8a93d1c82798c759abcad289465dbb4b8",
+          "quarterly_income_stmt.parquet": "8d2ff741bdde25d6d05e0aff35296afcda300cfcf33730fe36efb5f0672290a2",
+          "quarterly_cash_flow.parquet": "eeb0c441663e850c4428967392bf00ca60663052e920df60e529a3253ce8782e"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -314,8 +314,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "USD",
-        "rate": 0.10018263757228851,
-        "observed_at": "2026-12-18T21:08:46.796478+00:00",
+        "rate": 0.10057124495506287,
+        "observed_at": "2026-12-25T21:57:22.433979+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -340,7 +340,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:08:47.325777+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:22.806342+00:00",
       "ticker": "FRO.OL",
       "currency": "USD",
       "unit": "currency units",

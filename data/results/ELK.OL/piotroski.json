@@ -1,7 +1,7 @@
 {
   "ticker": "ELK.OL",
   "framework": "piotroski",
-  "computed_at": "2026-12-18T21:09:02.665484+00:00",
+  "computed_at": "2026-12-25T21:57:41.994675+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -309,12 +309,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "319d602e7d80eaec7089",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "475f4975f3b28e1f15c2",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:09:02.230384+00:00",
+        "source_fetched_at": "2026-12-25T21:57:41.402289+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -339,15 +339,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "b084fbcd2be337a2367d8035082b5e5d2315024ff6664744ae15023412f01a8a",
-          "income_stmt.parquet": "13ba4a7f405724f688160c71d68d26086a0d789a97dcaad9a5f26e3576950e92",
-          "cash_flow.parquet": "a8b33419c8a5d6cf1580aeb9b4048a5cd3c862a46a8c2cca2cdc48fe4b79a8ed",
-          "prices.parquet": "5ac68a921a839376ef4bfabd3fcd8d1a973f8207fd5ad2142b7050c11d40e79a"
+          "balance_sheet.parquet": "bace829c3c10f898338ce09f90affe04341458eee2cae67f1e2caa6b272d758e",
+          "income_stmt.parquet": "a220e8190b579cc484a33b6b01a960ec51968c43438f1351569a30aeb5395626",
+          "cash_flow.parquet": "79713ed455be1c22b9a473accf7676132e64c76875b67175a6cbb62626569c56",
+          "prices.parquet": "37ca808ad6d9d8644b104790567628757ab9a03ee7ce5b3acac92989059042f0"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:09:02.651135+00:00",
+        "source_fetched_at": "2026-12-25T21:57:41.981195+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-06-30",
@@ -377,15 +377,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "08f0875c244d8bbdb4f41127cb328f0811353e046eaf8eddf41d70dcff3611f4",
-          "quarterly_income_stmt.parquet": "e711ecb6da9106e4b7811f0316474b6424aa60a9af8e71356ab06cf3e31e44fb",
-          "quarterly_cash_flow.parquet": "9e2b03b2432a9e4b4a50ef62e66dd813baad46d9411a52bb6eb75ee074b3ff6d"
+          "quarterly_balance_sheet.parquet": "761c845021417427aa40a2f0bff7d9fa0a7d48475c7b9957db44e18454b03fbd",
+          "quarterly_income_stmt.parquet": "f3bc123c1116500c2d16a732bcac542acdb3090cede6ef3b754c20406e200ee8",
+          "quarterly_cash_flow.parquet": "833c258e19355cd6ac8c08550e8271186f944fc4d2db92098d9bbcfc0f73e3d0"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -421,7 +421,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-12-18T21:09:02.251368+00:00",
+        "observed_at": "2026-12-25T21:57:41.471335+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -446,7 +446,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:09:02.655085+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:41.984852+00:00",
       "ticker": "ELK.OL",
       "currency": "NOK",
       "unit": "currency units",

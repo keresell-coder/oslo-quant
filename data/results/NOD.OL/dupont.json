@@ -1,7 +1,7 @@
 {
   "ticker": "NOD.OL",
   "framework": "dupont",
-  "computed_at": "2026-12-18T21:09:00.445889Z",
+  "computed_at": "2026-12-25T21:57:39.237196Z",
   "periods": {
     "LTM 2026-09": {
       "net_profit_margin": 0.0713,
@@ -78,12 +78,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "cd38592eac2fc599f512",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "12c2b57f160b72d8360f",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:08:59.979659+00:00",
+        "source_fetched_at": "2026-12-25T21:57:38.632867+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -108,15 +108,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "e6568c77282f5e21cb41a45a19338b9fa67c81cc7d157e074386ece4b149e589",
-          "income_stmt.parquet": "ec84fc510008b6227b686f2d9840ec3ab3a084c0e433610993312262fc640599",
-          "cash_flow.parquet": "4c73723031d8a0066ba2ad5c67d29fb7b4ecf94fd57dbab6f7e3eeb17eb277e9",
-          "prices.parquet": "71ec35ee23479b97113809dd273c2777f5eef6dbd528b99ded017a835761b89f"
+          "balance_sheet.parquet": "ed522663c8cd97a1d364994995345a1994a809f6d5ad58e2ddabd2d5aa556520",
+          "income_stmt.parquet": "d3713ab6fed58e429290e61f011bf55563b170b5aec6a8b9811d0e9b27d6b7d1",
+          "cash_flow.parquet": "9b7aece94d9bdda0441070f07a006b760def01913a68faca38415cba32b6442d",
+          "prices.parquet": "c861698b416a37ba1186a05d32c3db184cf8bbd408f5ee75abab7e25d1b55686"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:09:00.394378+00:00",
+        "source_fetched_at": "2026-12-25T21:57:39.187525+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -145,15 +145,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "a57b67525e7a4f34cd3aaddd8e89adf8708d1ac3a7c2ec7fbae6c1bbc06f4c4a",
-          "quarterly_income_stmt.parquet": "ac9c80c7d4463818a764c9dade531ab93f800df317a33d35600d36589809f4ea",
-          "quarterly_cash_flow.parquet": "8e29118dfc5d70eb002a6408dc9c9fd32ad216713ecf620ee327d5fbdf0fdf0c"
+          "quarterly_balance_sheet.parquet": "4f820f99a31441d8e62b58220f9cfaa4d0e0f9caffd923c4e02e8df1726a7874",
+          "quarterly_income_stmt.parquet": "ee9a23763053dcf75be6b960eb4a70ef2fbfdfec9c2814685b3a581d53d9d74c",
+          "quarterly_cash_flow.parquet": "775ef69b297bf7b9518a5db3c8dd7f255726ba095c9735969540097819fcf294"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -194,8 +194,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "USD",
-        "rate": 0.10018263757228851,
-        "observed_at": "2026-12-18T21:09:00.003266+00:00",
+        "rate": 0.10057124495506287,
+        "observed_at": "2026-12-25T21:57:38.656029+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -2628,7 +2628,7 @@
           "sha256": "57699634177d8dfcaccc270f183eb724b01b8684b99f1c5743d80f6ee29038b2",
           "artifact_cache_used": true,
           "source_retrieved_at": "2026-10-24T21:23:05.063296+00:00",
-          "hash_checked_at": "2026-12-18T21:09:00.401858+00:00"
+          "hash_checked_at": "2026-12-25T21:57:39.195405+00:00"
         }
       ],
       "issues": [
@@ -3175,7 +3175,7 @@
     "debt_inputs": {
       "status": "qualified-selected-debt",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:09:00.439760+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:39.231881+00:00",
       "ticker": "NOD.OL",
       "currency": "USD",
       "unit": "currency units",
@@ -3755,14 +3755,14 @@
             "sha256": "f14b9619bec80be1326f2fd7d0486ed818e568e945cb685386f5521d87d6cd78",
             "artifact_cache_used": true,
             "source_retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-            "hash_checked_at": "2026-12-18T21:09:00.426244+00:00"
+            "hash_checked_at": "2026-12-25T21:57:39.218480+00:00"
           },
           {
             "source_id": "NOD2025",
             "sha256": "c4218f3030eca871d98648cd4994ed7deff8bfd427509578dcdcdefc6220c65b",
             "artifact_cache_used": true,
             "source_retrieved_at": "2026-10-25T09:45:25.650331+00:00",
-            "hash_checked_at": "2026-12-18T21:09:00.439672+00:00"
+            "hash_checked_at": "2026-12-25T21:57:39.231801+00:00"
           }
         ],
         "issues": [

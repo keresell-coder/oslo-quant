@@ -1,11 +1,11 @@
 {
   "ticker": "PUBLI.OL",
   "framework": "ohlson",
-  "computed_at": "2026-12-18T21:08:56.849448Z",
+  "computed_at": "2026-12-25T21:57:34.951166Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "2023": {
-      "o_score": 1.9597,
+      "o_score": 1.958,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -43,12 +43,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "828b9eca576d32cef627",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "8b199391950835e4b121",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:08:56.095295+00:00",
+        "source_fetched_at": "2026-12-25T21:57:34.249405+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -73,15 +73,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "7cd4b23a437c0acf70c41268b7606e1532e79f671c2ff18614ace7afee4c1974",
-          "income_stmt.parquet": "1c6ea14acad102d7b2a604c8aab992eda7c8a6123a8f810ac0865d9986bd3b21",
-          "cash_flow.parquet": "def03a1b479e2496406bf3d5f01c59d1148ceaa102b61bf9487ac48598a5e62c",
-          "prices.parquet": "9c46a5f951fa7aac55b600f8d7962c496632cbdcfbee699a23ba9b680c73f579"
+          "balance_sheet.parquet": "6a51e727a4c8953da9d84b34a1e0583b8f15358d8455d4ac8c6fb817d5242c5e",
+          "income_stmt.parquet": "4342af7a68862bf82c06033cac9b6c9c796e6dd558cd9c77b1974d75981ea8dd",
+          "cash_flow.parquet": "a38e9f37d33ab9141c93e26e46bd3ca549ae8565665229f3acad018756958df4",
+          "prices.parquet": "9554aef3a8cc9f11acde01c986225e9f6ed6b488404e6eaa9710cca4fc80367e"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:08:56.756705+00:00",
+        "source_fetched_at": "2026-12-25T21:57:34.837636+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-06-30",
@@ -110,15 +110,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "7602e90dcced77f526def367f28b00acac4c03e905153f0122a4ed9031807612",
-          "quarterly_income_stmt.parquet": "d9961accd89808a100251108438f1f812603ad2d12e36f03b6b446a97cfe746b",
-          "quarterly_cash_flow.parquet": "1a8818fea6d9fbecfe3e7990376d911bb500fe86a2a50ba9f88190b5f896ba17"
+          "quarterly_balance_sheet.parquet": "fd583665ce13054668fcca2689bd3e78b7275dc2df17c596e862ded399fa832d",
+          "quarterly_income_stmt.parquet": "09d03a565dc7a79c8cda788caeb7cb486f3b6440aeffdb7728c6167800741436",
+          "quarterly_cash_flow.parquet": "e2460ad28092a80f938130008a5af00161c95b45dbb3ddc0f46cb8da55ddc352"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -153,8 +153,8 @@
       "price_conversion": {
         "from": "NOK",
         "to": "SEK",
-        "rate": 1.0543500185012817,
-        "observed_at": "2026-12-18T21:08:56.289794+00:00",
+        "rate": 1.0542000532150269,
+        "observed_at": "2026-12-25T21:57:34.367957+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -375,7 +375,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:08:56.759976+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:34.840495+00:00",
       "ticker": "PUBLI.OL",
       "currency": "SEK",
       "unit": "currency units",

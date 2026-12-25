@@ -1,7 +1,7 @@
 {
   "ticker": "KOG.OL",
   "framework": "piotroski",
-  "computed_at": "2026-12-18T21:08:48.696169+00:00",
+  "computed_at": "2026-12-25T21:57:24.103965+00:00",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
@@ -309,12 +309,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "9f60f44250975194ca4f",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "37a3245e3b786fe93937",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:08:48.144674+00:00",
+        "source_fetched_at": "2026-12-25T21:57:23.668959+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -339,15 +339,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "af651dc45e46e7035434aefede551390b344c73d7f31fddb84127c07ab5ae512",
-          "income_stmt.parquet": "f436c163e62212a380732d205b10bc8480087c8b9df8a0cd86f69ef1988ae126",
-          "cash_flow.parquet": "1bde15b9b21f388369f7c1f41222f98ee53e7b5a2e1eee18d35cfc0ca746121b",
-          "prices.parquet": "f4fd01e02d72a43ccb182afb2f3bd535242d66d82c48e53d7f778f3235d543d8"
+          "balance_sheet.parquet": "7e344427a32b9e42aa8a9643d5dfc2adb0ab2df95ecbc3e5bb09b622c0e6268d",
+          "income_stmt.parquet": "a15fcf5f4f4ed9d0107e496f2048a9c247facee06fb2492d121e57ad639713cb",
+          "cash_flow.parquet": "aeeb8108e179b1af0608e8e5790da5011d4708a354fa95d1a53c30ddf8e9f7f7",
+          "prices.parquet": "6f14684af932a07a9fb2d14d43639cf6d2e2e04a0f835f415f18dec196133a4c"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:08:48.682477+00:00",
+        "source_fetched_at": "2026-12-25T21:57:24.090849+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -376,15 +376,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "12d6de0af835db60be026bf0ee9310e3d0655892905528e3ea14a5f06e9e4ff9",
-          "quarterly_income_stmt.parquet": "985c4204c1ad2b040e957cefb6bb60cfc8a34b7089b8a38f4eaef7fc4ee6c300",
-          "quarterly_cash_flow.parquet": "070c9bf4de11e50cfe05c759a1e9cdc8324c3dbd0bfc2ed5f953300986568fcf"
+          "quarterly_balance_sheet.parquet": "d740638f6a77eed4b7b229dc6005d1331ce3cfc0c6c1dcc603be901c572dd7d6",
+          "quarterly_income_stmt.parquet": "bacc388ec86ae329b29f150c42ce05e5e706ce5d33047d94fd23ac21ffb83fd5",
+          "quarterly_cash_flow.parquet": "9f0098424a5ec87626b050b0ec0bcf0b2cd2dfd913beba17e58887cce123d9a1"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -420,7 +420,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-12-18T21:08:48.195385+00:00",
+        "observed_at": "2026-12-25T21:57:23.680165+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -445,7 +445,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:08:48.686416+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:24.094474+00:00",
       "ticker": "KOG.OL",
       "currency": "NOK",
       "unit": "currency units",

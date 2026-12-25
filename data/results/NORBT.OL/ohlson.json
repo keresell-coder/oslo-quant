@@ -1,11 +1,11 @@
 {
   "ticker": "NORBT.OL",
   "framework": "ohlson",
-  "computed_at": "2026-12-18T21:09:05.923777Z",
+  "computed_at": "2026-12-25T21:57:46.006444Z",
   "methodology_version": "2026-10-24-methodology-v2",
   "periods": {
     "LTM 2026-09": {
-      "o_score": -1.2848,
+      "o_score": -1.2864,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -22,7 +22,7 @@
       }
     },
     "2025": {
-      "o_score": -1.6778,
+      "o_score": -1.6794,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -39,7 +39,7 @@
       }
     },
     "2024": {
-      "o_score": -2.0656,
+      "o_score": -2.0672,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -56,7 +56,7 @@
       }
     },
     "2023": {
-      "o_score": -2.1083,
+      "o_score": -2.1099,
       "bankruptcy_probability": null,
       "probability_status": "withheld: uncalibrated adaptation; no population/event/horizon validation",
       "size_authentication": "open: retained USD-millions/current-FX convention is not authenticated as original SIZE",
@@ -94,12 +94,12 @@
   "price_currency": "NOK",
   "source_metadata": {
     "schema_version": 1,
-    "run_id": "a2b2c662f3a0467caf3affe0b1e01077",
-    "snapshot_id": "b2973df6ba2ba53c52fe",
+    "run_id": "88e193df36c844f992e0682eb4c20704",
+    "snapshot_id": "21e1551265bd7cc22ee9",
     "provider": "Yahoo Finance via yfinance",
     "groups": {
       "annual": {
-        "source_fetched_at": "2026-12-18T21:09:05.439010+00:00",
+        "source_fetched_at": "2026-12-25T21:57:45.564716+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2021-12-31",
@@ -124,15 +124,15 @@
           ]
         },
         "cache_hashes": {
-          "balance_sheet.parquet": "562d804379da2bb15b79cc751934dc2b21ca605c0885a3c38e15a4924710ca16",
-          "income_stmt.parquet": "c22cfe85fd2eb85147eb4994a2da6fe02848ffb36b93043fbec88b589a58fb0c",
-          "cash_flow.parquet": "d3220169c888e9907d97239310abecc97721d4b485371b39749721f4401dbcb8",
-          "prices.parquet": "cbe8fb1286c47c8db47dab6ab5ac24ab1ccca2d42abee7634a576b91ce27862f"
+          "balance_sheet.parquet": "aa48358dedfa7e09542c15aa58e2006f28475481b566201843bedaca97b5bbb8",
+          "income_stmt.parquet": "e7e3201831983bb6346ee910fb140c0c82b2ac9a12c7b37cd65198c405b2ee13",
+          "cash_flow.parquet": "7d3d4455ef6f9905300837ffcc72312b460ee20e197154dee569c11bad61698f",
+          "prices.parquet": "d7252c7038979cf7a80577a29538ce66f21cf0e90334a379857ebeb649ad7ac8"
         },
         "cache_used": false
       },
       "quarterly": {
-        "source_fetched_at": "2026-12-18T21:09:05.901304+00:00",
+        "source_fetched_at": "2026-12-25T21:57:45.985039+00:00",
         "statement_period_ends": {
           "balance_sheet": [
             "2025-03-31",
@@ -163,15 +163,15 @@
           ]
         },
         "cache_hashes": {
-          "quarterly_balance_sheet.parquet": "aeb4b6c37d6087867b21a50feb52da39e93eb0e753e6d5b512c887289aeaa193",
-          "quarterly_income_stmt.parquet": "5c50cbc60c487db6708123883e5f9ef6a6f4c3cffa363d5bb868546ba4f878b3",
-          "quarterly_cash_flow.parquet": "976b702b1f41ac813ab769044e1e86506ab011a97f22ac8e795262930e778cab"
+          "quarterly_balance_sheet.parquet": "473fbe389f1cf1881ef861bb6c82042f570954936adc4ca5dd0da7677924f304",
+          "quarterly_income_stmt.parquet": "7c73d78321545ee5094df06e823a466b30eae9701216e47fd76231843913054a",
+          "quarterly_cash_flow.parquet": "0595b7bc9dcbd95e4e0d189320bd3e45d3710112c91c9836e87eb9c5a7c03e49"
         },
         "cache_used": false
       }
     },
     "latest_statement_period_end": "2026-09-30",
-    "statement_age_days": 79,
+    "statement_age_days": 86,
     "statement_status": "available",
     "missing_statement_tables": [],
     "filing_publication_date": null,
@@ -207,7 +207,7 @@
         "from": "NOK",
         "to": "NOK",
         "rate": 1.0,
-        "observed_at": "2026-12-18T21:09:05.460862+00:00",
+        "observed_at": "2026-12-25T21:57:45.575598+00:00",
         "source": "Yahoo Finance via yfinance FX; current conversion, not historical-period FX"
       }
     },
@@ -232,7 +232,7 @@
     "debt_inputs": {
       "status": "not-configured",
       "contract_version": "2026-10-25-debt-v1",
-      "evaluation_as_of": "2026-12-18T21:09:05.905343+00:00",
+      "evaluation_as_of": "2026-12-25T21:57:45.988927+00:00",
       "ticker": "NORBT.OL",
       "currency": "NOK",
       "unit": "currency units",
